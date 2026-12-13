@@ -1,0 +1,18 @@
+{
+  "eventId": "401909450",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "Hvg4Huzv4ci9JpsV2Rg9W872YxWDKMaN5Q1x6HjsFJGY",
+  "marketId": 196404227166764,
+  "question": "ATL leads PHI at half?",
+  "side": "no",
+  "score": "51-59",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+  "sha256": "b00c8bbf24cc732e6bee3083cbdf03d9c99fe3844dcecb2a41abe2a7ec2db618",
+  "resolveSig": "JnEsEfHxuoqWJeiiCXSp6v1h9Mc8qC8mwoNQaSmbYsQEVVMyzvQgZb8iF6SEyoHn7j57azrGf9a7m8hiTq3fvoR",
+  "memo": "sweat v1|event=401909450|market=Hvg4Huzv4ci9JpsV2Rg9W872YxWDKMaN5Q1x6HjsFJGY|side=no|score=51-59|sha256=b00c8bbf24cc732e6bee3083cbdf03d9c99fe3844dcecb2a41abe2a7ec2db618",
+  "resolvedAt": "2026-12-05T01:14:41.366Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909450-half.json"
+}

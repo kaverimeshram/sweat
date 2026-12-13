@@ -1,0 +1,20 @@
+sweat e2e 2026-12-04T20:55:16.089Z program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y rpc https://api.devnet.solana.com
+source https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086 sha256 55f268283ab34b88...
+MIA 28+23+32+42 = 125 | WSH 25+37+26+33 = 121 STATUS_FINAL
+PASS settlement: winner yes 125-121 | half no 51-62
+PASS devig(-148,+124) = 0.5721
+PASS halfFromWin == fairFromScore(m=0,f=0.5) for nba/nfl/cfb
+PASS seed rounding and clamp
+RED (expected) with halfLines [2,3]: MIA leads WSH at half settles NO (score 74-59)
+'yes' !== 'no'
+PASS must-fail: mutated half window went red, original green
+operator E1DFNaf9FutV6goqF95MckgLxQqwUbPsj5PziVvzK8Gd trader 89RnBsp78usZiRjbuXMNCCg4YGk3munxuJMHbGYuJ8dz
+create E2E MIA beats WSH? #401910086 market FSqX7E26Fs7TtgJ5UQhPp3rhHiEaB8oMQ2NV1jSAaRcr id 193312026750176 sig 3NKGZq9c18vfSfDqD3BNuLDMbLpDSQzvpZDcCQuGWbFQHd9DSGwQnngGtHqoW7adcpzSNKZnmBPMbC1tXZVBVtZM SOL spent 0.0278
+trader buy 5 mUSDC sig qhfS5n4Q9wBVmHDBsUDGczXLVFbAhjbmPxYKuRriSjDyybK1vFYZpw8efGyzEnB1AB8nWpaKnCZiEYdMtLFvxoY YES tokens 8.359866 price 0.5700 -> 0.6022
+reprice sig 21nWEqsBr6HSdbaJXzwjSUUmh3H7iNEeEwTpx8AHB6W1gHHaMg52kXU5AzxSovNvxJxwtfHnmvoiN2ceBqSRkMZc price 0.6022 -> 0.8046 fair 0.8 tx amount 43.75 mUSDC
+ESPN read 1 STATUS_FINAL 125-121 sha256 7908a88f4ad974bdd2a4b53f34f414740ed98bbf1ec16dfa976cc9be865052b1
+ESPN read 2 STATUS_FINAL 125-121 sha256 f582c69ea4f6258fb4fe0cf9e1bd0ca41de7aff74370170cf0f14aa3a953374d
+resolve sig 5DVMkdHMxEfDt2WetUdfgCTid8wsnU2M4JCVBzLaosoMqim5iGX7Z5A7GpU7xfSViuuRscLyWBetXXARinDdKKdD memo sweat v1|event=401910086|market=FSqX7E26Fs7TtgJ5UQhPp3rhHiEaB8oMQ2NV1jSAaRcr|side=yes|score=125-121|sha256=f582c69ea4f6258fb4fe0cf9e1bd0ca41de7aff74370170cf0f14aa3a953374d
+claim sig 3mxUcaD2PprLfvT1PkD3EzoDJ3Kie2KAhkPkVfuFCnjcm1Bukjvz5VGTZRaBB8GPMxFB1gJoaYSjugzm9SgpjKnp mUSDC 978 -> 986.359866 YES 8.359866 -> 0
+recycle {"claimLpResiduals":"already claimed","claimWinnings":"27SYZ1Hci4cbzmT1XNLWB5Mm94u7n3ZhZHgUAtQUtiCUdqCG1K6kTiw9Dnsgfv8AiZ7n8zkehmND6KfxvaqrMekZ"} operator mUSDC 759.517948 -> 848.93308
+PASS e2e market FSqX7E26Fs7TtgJ5UQhPp3rhHiEaB8oMQ2NV1jSAaRcr operator SOL now 0.1910

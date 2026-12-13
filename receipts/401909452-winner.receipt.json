@@ -1,0 +1,18 @@
+{
+  "eventId": "401909452",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "6er6pHfTvh3G6d1MEPnVUDnH2EKVPbtLBqyU9zcG1JpM",
+  "marketId": 176490945374348,
+  "question": "DET beats BOS?",
+  "side": "no",
+  "score": "103-117",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909452",
+  "sha256": "c64e0e5c6c5793fb5cb30a1dc1878bcd967f044b23eec9103a9b0e10ea9bb86e",
+  "resolveSig": "3ZyMKtDyZpkmJZ1FX5otVX7SQiJn5tUvvsTKs4Be7chToJMJ3D5UWdjqFJopYRvd6AJr6ojmb1EvfSr3kRRsDJAV",
+  "memo": "sweat v1|event=401909452|market=6er6pHfTvh3G6d1MEPnVUDnH2EKVPbtLBqyU9zcG1JpM|side=no|score=103-117|sha256=c64e0e5c6c5793fb5cb30a1dc1878bcd967f044b23eec9103a9b0e10ea9bb86e",
+  "resolvedAt": "2026-12-06T03:10:37.466Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909452-winner.json"
+}

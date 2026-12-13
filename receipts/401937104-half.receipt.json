@@ -1,0 +1,18 @@
+{
+  "eventId": "401937104",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "BUhrDHtug6q6hPDE2WnirnYXgFyVN3Bps7Jp95K1nfSF",
+  "marketId": 271972023269648,
+  "question": "TOR leads CHA at half?",
+  "side": "yes",
+  "score": "61-53",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
+  "sha256": "a858274bfecbdcca8bd6b93bdd6b3aff9c5c91515b1fafe231fd9c417ad86b8f",
+  "resolveSig": "5ZtYhmXKREAbdbsxYMahtnB9adYwLjDHTiFbz2oTtBBMHg5F4QyKmhyvM1GZHdS8fAD8GnZ1JgyaSbjtFsdbnmji",
+  "memo": "sweat v1|event=401937104|market=BUhrDHtug6q6hPDE2WnirnYXgFyVN3Bps7Jp95K1nfSF|side=yes|score=61-53|sha256=a858274bfecbdcca8bd6b93bdd6b3aff9c5c91515b1fafe231fd9c417ad86b8f",
+  "resolvedAt": "2026-12-08T04:40:55.944Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937104-half.json"
+}

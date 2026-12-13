@@ -1,0 +1,30 @@
+sweat e2e 2026-12-08T05:13:16.149Z program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y rpc https://api.devnet.solana.com
+source https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086 sha256 9ac13f85d949ea36...
+MIA 28+23+32+42 = 125 | WSH 25+37+26+33 = 121 STATUS_FINAL
+PASS settlement: winner yes 125-121 | half no 51-62
+PASS devig(-148,+124) = 0.5721
+PASS halfFromWin == fairFromScore(m=0,f=0.5) for nba/nfl/cfb
+PASS seed rounding and clamp
+PASS depth at 0.05 $10 move 0.1601 -> 0.0150 with +125 mUSDC
+PASS depth at 0.37 $10 move 0.0918 -> 0.0150 with +211 mUSDC
+PASS depth at 0.6 $10 move 0.0871 -> 0.0150 with +202 mUSDC
+PASS depth at 0.93 $10 move 0.1537 -> 0.0150 with +151 mUSDC
+PASS featured pick
+RED (expected) with halfLines [2,3]: MIA leads WSH at half settles NO (score 74-59)
+
+'yes' !== 'no'
+
+PASS must-fail: mutated half window went red, original green
+operator E1DFNaf9FutV6goqF95MckgLxQqwUbPsj5PziVvzK8Gd trader 89RnBsp78usZiRjbuXMNCCg4YGk3munxuJMHbGYuJ8dz
+create E2E MIA beats WSH? #401910086 market HAc9MiAzChyQpebc77cX6pnDJr4ifpbLWhgMCbbR6ZVA id 166426086650566 sig 4hQj68VafaaRxtQbGDXcVpuZknKXwtd9hbsNiTVSSFv6Jf4qnGYtbVFYZzCnZSK9m7GufurLEJAio69nsP1TQx3g SOL spent 0.0278
+trader buy 5 mUSDC sig 25jhgEnqpxG8BVzvmdqNbyRjjj7ANXbdRVTbQMUvnCVjE4ZwcnHYuPyEx7y4uHYxc624K15cBPiEYnL2rQ4Trn2J YES tokens 8.358927 price 0.5700 -> 0.6023
+reprice sig 2gM3BgwuYRnLdbWhx1xbLfcMNEa8sZLGa3Zv1CvTwpazXUwKU6MRk4ZzzxuuUiAeRHQEzdM5r7aSbdfPB9z8tQN2 price 0.6023 -> 0.8004 fair 0.8 tx amount 42.1875 mUSDC
+ESPN read 1 STATUS_FINAL 125-121 sha256 65a8374adbef5fb73f16207decd74444679f9bd9a5882a069e9c342f5ee1ab23
+ESPN read 2 STATUS_FINAL 125-121 sha256 bfe45be612ef71e0cd5b6b87993ba0ab2c846b3e8c921809786f5f70a51f3331
+resolve sig 4MXF96HXZu5UoCsqCxjQAayKBWUmxMyCULtvCsNW4H3H19VAiaMVdeF4EQ2a1RDgpDx3rxvGwxdtbdqreSx1X4N4 memo sweat v1|event=401910086|market=HAc9MiAzChyQpebc77cX6pnDJr4ifpbLWhgMCbbR6ZVA|side=yes|score=125-121|sha256=bfe45be612ef71e0cd5b6b87993ba0ab2c846b3e8c921809786f5f70a51f3331
+claim sig 3HCNopKrN7tuh7nDJ6C9QApaFpp4SoDgpnz8tPyTuYwNfShWU5Mz5xQM7uAYPaKTD6hP8pWUCNpTZnymnf5XfEuZ mUSDC 79.798709 -> 88.157636 YES 8.358927 -> 0
+recycle {"claimLpResiduals":"2EJ1QZaDFJ9zZ8UvkLDkjr2ruDQAvNwb8bhunUwjJRac49PXyoMWoU5iahJ5PcccA7fjKAZBPS1amTg1L4PQFP6q","claimWinnings":"a6cKurK6p9dU1Pdpkt2iduwdZnrZYoVUHyvkKp43Bf4wpzjkrrcYesZwceXTDR4njSWkEEJYP8M3qY4YkZn58Ft"} operator mUSDC 9490.905249 -> 9578.790069
+stale market MEM beats SA? #401937080 2h3ijimNZBS91nF6aLTyGF5h9kV7KYZqAfGL4reTy1ZS last accrual 725 min ago | accrual-aware quote 3579402 program simulation 3579415 textbook quote 45397691
+must-fail: textbook minOut 44943714 > program out 3579415 reverted with SlippageExceeded
+stale buy sig 5WpkbiagK3gtAbV5dcTrpRFWmxZBTggYwnfaSFikRrKWqDJRnfBwfHpW94JC1BsLkQquzwD2bE13D9KB2GL7dgeB minOut 3543607 received 3579413
+PASS e2e market HAc9MiAzChyQpebc77cX6pnDJr4ifpbLWhgMCbbR6ZVA operator SOL now 0.2338

@@ -1,0 +1,18 @@
+{
+  "eventId": "401869545",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "EJPwgTnZPrzEU1qp7ibPA21YdGa3c78HVFvTsQmysbng",
+  "marketId": 185885704574496,
+  "question": "UGA beats TEX?",
+  "side": "yes",
+  "score": "34-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869545",
+  "sha256": "4fdfe3a7b71f0b3122e6ae5d96ea1a9e4b87371e593056ecd124b9d5a740f7f1",
+  "resolveSig": "N8Z6ssUfSVXg6WrpJz9HrTXXERaYkmnRFgcbfxYcuXTkteFcbB1zkzaDyDV5f1GABst2K25QioNDa77XWSvXdch",
+  "memo": "sweat v1|event=401869545|market=EJPwgTnZPrzEU1qp7ibPA21YdGa3c78HVFvTsQmysbng|side=yes|score=34-17|sha256=4fdfe3a7b71f0b3122e6ae5d96ea1a9e4b87371e593056ecd124b9d5a740f7f1",
+  "resolvedAt": "2026-12-06T00:49:00.383Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869545-winner.json"
+}

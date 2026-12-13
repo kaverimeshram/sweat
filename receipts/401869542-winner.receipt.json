@@ -1,0 +1,18 @@
+{
+  "eventId": "401869542",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "84XaQXCqUuC5P2dF9gdGt4bw1YaNFEi8z2tQ86EigTqr",
+  "marketId": 273880967640226,
+  "question": "BOIS beats SDSU?",
+  "side": "yes",
+  "score": "28-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542",
+  "sha256": "f34cbf88897c5da145f206a5a6229d059e30cf20dc31bbd9b06939d0db089492",
+  "resolveSig": "5Q7cbmDYa5GSNXUu3vUfxUFgGzvj4a3Gu77ZXyFDPkkCqbZoQR8iaANsYWPppdN7mJ2yi4xbeZ4RumXhPE874ozu",
+  "memo": "sweat v1|event=401869542|market=84XaQXCqUuC5P2dF9gdGt4bw1YaNFEi8z2tQ86EigTqr|side=yes|score=28-17|sha256=f34cbf88897c5da145f206a5a6229d059e30cf20dc31bbd9b06939d0db089492",
+  "resolvedAt": "2026-12-05T04:25:44.170Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869542-winner.json"
+}

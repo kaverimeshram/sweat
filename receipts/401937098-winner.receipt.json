@@ -1,0 +1,18 @@
+{
+  "eventId": "401937098",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "ALmzWeHWE37nAK5R6GHP6du1m2eMt1MUSFP7Fmx7DH9b",
+  "marketId": 62638199844218,
+  "question": "CLE beats ORL?",
+  "side": "no",
+  "score": "105-118",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937098",
+  "sha256": "247dd362bd9ae4d9507778b177c376a71fccd303109aed0071eaf9b40fe062d0",
+  "resolveSig": "5DiGMWK75eJKdM9AYc1vQDF3tJyMLSqoSDDr8mevgsMAUMge7wTJzYTwy11BqbWMonFxTC1Wtppzwk1FJDfZmnaV",
+  "memo": "sweat v1|event=401937098|market=ALmzWeHWE37nAK5R6GHP6du1m2eMt1MUSFP7Fmx7DH9b|side=no|score=105-118|sha256=247dd362bd9ae4d9507778b177c376a71fccd303109aed0071eaf9b40fe062d0",
+  "resolvedAt": "2026-12-07T01:31:45.346Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937098-winner.json"
+}

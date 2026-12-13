@@ -1,0 +1,18 @@
+{
+  "eventId": "401873102",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "6PNgnspZt5opY4aVo3ne2wK8gid8r41JMyPwvhadbRZo",
+  "marketId": 71112350460897,
+  "question": "TEN leads WSH at half?",
+  "side": "yes",
+  "score": "13-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873102",
+  "sha256": "10527d6bf5ede4bdeb2925d3a1cae5c3e563951c1e226be8ef5f658d3cd8b3e3",
+  "resolveSig": "21onHwRrGYGuxoN5M8gAiCGUMXLNJUHt9dXdrUz2ZLCVN2hJ6DDr1dzPqusQWv64xRJfY1WP7qRXuuEPiBaoqAWp",
+  "memo": "sweat v1|event=401873102|market=6PNgnspZt5opY4aVo3ne2wK8gid8r41JMyPwvhadbRZo|side=yes|score=13-3|sha256=10527d6bf5ede4bdeb2925d3a1cae5c3e563951c1e226be8ef5f658d3cd8b3e3",
+  "resolvedAt": "2026-12-06T19:30:40.460Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873102-half.json"
+}

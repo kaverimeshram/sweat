@@ -1,0 +1,18 @@
+{
+  "eventId": "401869535",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "E5th9P6MFmKN9zPykCN9jmRUz62AiyFEFaKfEiKst3k3",
+  "marketId": 59447771680753,
+  "question": "LIB leads JXST at half?",
+  "side": "yes",
+  "score": "10-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535",
+  "sha256": "34eb5c8f976ec6fb746e82125a62f74ef24b48d00b411351c692695bca4fca06",
+  "resolveSig": "2zwsQXKEqrRx91FQnFc8tDyB3nz28B3WXpHTnGfT94UGrJVcrc2iFS5HeTcG3HQtUbowi5KjGeLm7k2u8K2ej5zJ",
+  "memo": "sweat v1|event=401869535|market=E5th9P6MFmKN9zPykCN9jmRUz62AiyFEFaKfEiKst3k3|side=yes|score=10-3|sha256=34eb5c8f976ec6fb746e82125a62f74ef24b48d00b411351c692695bca4fca06",
+  "resolvedAt": "2026-12-05T00:40:51.847Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869535-half.json"
+}

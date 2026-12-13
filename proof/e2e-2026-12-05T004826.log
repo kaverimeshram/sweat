@@ -1,0 +1,25 @@
+sweat e2e 2026-12-05T00:48:26.112Z program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y rpc https://api.devnet.solana.com
+source https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086 sha256 bfc6673da59da4de...
+MIA 28+23+32+42 = 125 | WSH 25+37+26+33 = 121 STATUS_FINAL
+PASS settlement: winner yes 125-121 | half no 51-62
+PASS devig(-148,+124) = 0.5721
+PASS halfFromWin == fairFromScore(m=0,f=0.5) for nba/nfl/cfb
+PASS seed rounding and clamp
+RED (expected) with halfLines [2,3]: MIA leads WSH at half settles NO (score 74-59)
+
+'yes' !== 'no'
+
+PASS must-fail: mutated half window went red, original green
+operator E1DFNaf9FutV6goqF95MckgLxQqwUbPsj5PziVvzK8Gd trader 89RnBsp78usZiRjbuXMNCCg4YGk3munxuJMHbGYuJ8dz
+create E2E MIA beats WSH? #401910086 market 4yTYQ8VBuCdRQ6ovb5Mp66F74SWAvPdc7zwn8AJ8uuM id 29043360869144 sig 3MiVnjfD3V7KrsRJt1ozQ5evmPhEaZ239yYvYkqWoHrWZpYrTLiGzy4boGc8qdMwWZ8RvYVjkGgtGey5xy7MbezW SOL spent 0.0278
+trader buy 5 mUSDC sig NS9KTgzQ5mFrhbGuQ7TsHiBNynj6UVTHf13sStnbtfpJ9M9vCTGq2mSQqUk4BY5E41yWAfEbUibHoXD4Tmsrybe YES tokens 8.359554 price 0.5700 -> 0.6022
+reprice sig Kxm8v4nJFehNe7d7okT2vsfqSxq8V4eQn76yUmakbA1kMqaFvBoLGGpGp7j1Z2TRMKRd2ZajcLHVJqQ9fJyZk2g price 0.6022 -> 0.8046 fair 0.8 tx amount 43.75 mUSDC
+ESPN read 1 STATUS_FINAL 125-121 sha256 0c80d1659dd88f44d65befc37406ca1ea2c06a38aeb9550acb7a726330ca723d
+ESPN read 2 STATUS_FINAL 125-121 sha256 960367f29c1244c10f6d05c88834e7030d99ddfb3b4bfe97a18c827333255d42
+resolve sig 635Qhcd5hEyoNrC9XQDsWTWy5Ej6V3v3KMUCHQXxv9Z68siztSpodqArmKJW5L5d4e8dGzMvoE6rkq78sfnvRfmE memo sweat v1|event=401910086|market=4yTYQ8VBuCdRQ6ovb5Mp66F74SWAvPdc7zwn8AJ8uuM|side=yes|score=125-121|sha256=960367f29c1244c10f6d05c88834e7030d99ddfb3b4bfe97a18c827333255d42
+claim sig 3faBHwMu9RrWxqSyuo8Y2tPC5UQnwBMvZU2gSo8vaXP5crwe1WuEhHZZxvfcbzRiteoo9FwL1WNF7MQaejivkWZG mUSDC 985.079599 -> 993.439153 YES 8.359554 -> 0
+recycle {"claimLpResiduals":"5nitFNSucyNK3PiaFVyS8iP1dEhps1u9EG7gCP2DbbK12w2Tcw5RDAp5iUvTeH8BNHBSWdpX9ZSKbfGxRaYMxzeq","claimWinnings":"5fN5qdosp6tEaaMVERiYozo73XWHp1NrFNQwxxsSEnHh5Djm8LowCuzgpRrWjtSnYJ9gfjQMuXSXppu4qH6P4xni"} operator mUSDC 974.02272 -> 1063.438163
+stale market UTAH leads TTU at half? #401869533 8EXrp1KUtjPpsQ2jnGScEeWNy7sfqaQdAxhPKjUycrNh last accrual 168 min ago | accrual-aware quote 1854571 program simulation 1854572 textbook quote 18945058
+must-fail: textbook minOut 18755607 > program out 1854572 reverted with SlippageExceeded
+stale buy sig 42uDHwLpFKD3x8jR9joC96HVE8aaTKQk2BCGVsHEVJu2wmkRcyPhSUYt8MFTG76QHZueQXo6zW3ybvz2x8eXgRKz minOut 1836025 received 1854551
+PASS e2e market 4yTYQ8VBuCdRQ6ovb5Mp66F74SWAvPdc7zwn8AJ8uuM operator SOL now 9.1208

@@ -1,0 +1,18 @@
+{
+  "eventId": "401873103",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "2D2yj21rrFUTuDjCcrCE61TCjECL4KYYLKZmyqTq8HAc",
+  "marketId": 36885712176894,
+  "question": "DEN beats MIA?",
+  "side": "yes",
+  "score": "41-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873103",
+  "sha256": "cacd31fbd8e51236f66dd2f446730a89a5166415cb95cd455f09e6f02399c3e9",
+  "resolveSig": "4W9iQqGRRAimVwTuHHzjvzUjHaV1AfQbQrPTTmBJpAuLPmjZfewBHR5HhgZ317JVcxzSpqnh1MCnZWbAL1eySbUV",
+  "memo": "sweat v1|event=401873103|market=2D2yj21rrFUTuDjCcrCE61TCjECL4KYYLKZmyqTq8HAc|side=yes|score=41-10|sha256=cacd31fbd8e51236f66dd2f446730a89a5166415cb95cd455f09e6f02399c3e9",
+  "resolvedAt": "2026-12-07T00:16:34.679Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873103-winner.json"
+}

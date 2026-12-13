@@ -1,0 +1,18 @@
+{
+  "eventId": "401869534",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "Fo5kJG4Z6TvJTMzDWv9Rw7XHPkV26ERTfLREReFxQk7B",
+  "marketId": 214795916392361,
+  "question": "IU leads UCLA at half?",
+  "side": "yes",
+  "score": "17-14",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869534",
+  "sha256": "ea5f161e1d1b3518c122fae33fd7a33a3b6573289283137d964eb09376e27781",
+  "resolveSig": "42riQDc4mMv1aoYL9gW2PfnFkgxQSY5ER1Nr1tusMADLufYK5u3bN1UxZfgVnPM6YVrrUgnnxPvqpRVTQFwoqRRX",
+  "memo": "sweat v1|event=401869534|market=Fo5kJG4Z6TvJTMzDWv9Rw7XHPkV26ERTfLREReFxQk7B|side=yes|score=17-14|sha256=ea5f161e1d1b3518c122fae33fd7a33a3b6573289283137d964eb09376e27781",
+  "resolvedAt": "2026-12-06T02:40:41.382Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869534-half.json"
+}

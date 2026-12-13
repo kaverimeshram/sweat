@@ -1,0 +1,18 @@
+{
+  "eventId": "401937106",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "W1SsB9DcUhFeqns7kB9vWnUwH3XxZznYvWK3q79rCd5",
+  "marketId": 157227965315829,
+  "question": "NO beats GS?",
+  "side": "no",
+  "score": "119-120",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106",
+  "sha256": "483577f3e8a7632d5c25ef7fac3ff832d8d1daecc4ae7ba96b85c24531ec5fd7",
+  "resolveSig": "yNRdPU2HaG42RA6iomEdBa3RLNccSk7gBHa7QgJJ2p6o6PwQHYFeKRy3Wa9qGQVwtr4w8ScwVtEmMjaWaXzEmy9",
+  "memo": "sweat v1|event=401937106|market=W1SsB9DcUhFeqns7kB9vWnUwH3XxZznYvWK3q79rCd5|side=no|score=119-120|sha256=483577f3e8a7632d5c25ef7fac3ff832d8d1daecc4ae7ba96b85c24531ec5fd7",
+  "resolvedAt": "2026-12-08T04:42:20.228Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937106-winner.json"
+}

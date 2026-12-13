@@ -1,0 +1,18 @@
+{
+  "eventId": "401937103",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "CJxbeZLXgFdXBZbJkXkLxU8pcgpSsUrVN5oytD3G5cBW",
+  "marketId": 190190336760419,
+  "question": "IND beats MIA?",
+  "side": "yes",
+  "score": "138-110",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+  "sha256": "05c05880b9f23cf44b5fae6028dc708ddbffc72fbae17b06fc7bb64449e2e69e",
+  "resolveSig": "4BavNCiMKASfdLZif4rWxurFHANx9bhCMnKMhUuQja4fgDTe8V7zu2JZaeFKqisv8tze824XsEQXy9Hib9YSFjP7",
+  "memo": "sweat v1|event=401937103|market=CJxbeZLXgFdXBZbJkXkLxU8pcgpSsUrVN5oytD3G5cBW|side=yes|score=138-110|sha256=05c05880b9f23cf44b5fae6028dc708ddbffc72fbae17b06fc7bb64449e2e69e",
+  "resolvedAt": "2026-12-08T04:41:37.880Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937103-winner.json"
+}

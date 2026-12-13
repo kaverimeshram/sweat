@@ -1,0 +1,18 @@
+{
+  "eventId": "401874049",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "67SZX3D6TT8ECu5wkzXMzwY96PKjmy2AENDXA3jWtnKX",
+  "marketId": 170777445787464,
+  "question": "UNM beats NDSU?",
+  "side": "yes",
+  "score": "30-27",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049",
+  "sha256": "80bbf747519b94ed039e60fbee404911c5007773d8f352249ad161f26614ded4",
+  "resolveSig": "WHVp8yjYesAcySPpsrXUnZooE1hjgb2aWfuydSjq7TkgBV1ygcCnfxAVeA9vJMrXLa5kA2DrTr4eLfEGsX71faJ",
+  "memo": "sweat v1|event=401874049|market=67SZX3D6TT8ECu5wkzXMzwY96PKjmy2AENDXA3jWtnKX|side=yes|score=30-27|sha256=80bbf747519b94ed039e60fbee404911c5007773d8f352249ad161f26614ded4",
+  "resolvedAt": "2026-12-05T06:15:41.280Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401874049-winner.json"
+}

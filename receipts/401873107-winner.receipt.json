@@ -1,0 +1,18 @@
+{
+  "eventId": "401873107",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "6K26QPNBKcggEG8WwrydykCNy645H1e9S7dHVpFfdKqZ",
+  "marketId": 9909842163143,
+  "question": "PIT beats HOU?",
+  "side": "yes",
+  "score": "13-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873107",
+  "sha256": "09d34998de842c637a9bc1b2e6979abf6c376c7ebe04a07df1d14f19871f4974",
+  "resolveSig": "3CfDnGtaHuqHoxQYwtu4ervsnJRnwRn4NUNYoH7D2XZyXMorcBKFKsh1VzQDUPLZ7rduU2RWGmZ5Ns8kBVmUoeVZ",
+  "memo": "sweat v1|event=401873107|market=6K26QPNBKcggEG8WwrydykCNy645H1e9S7dHVpFfdKqZ|side=yes|score=13-10|sha256=09d34998de842c637a9bc1b2e6979abf6c376c7ebe04a07df1d14f19871f4974",
+  "resolvedAt": "2026-12-07T04:26:44.737Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873107-winner.json"
+}

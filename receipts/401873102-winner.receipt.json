@@ -1,0 +1,18 @@
+{
+  "eventId": "401873102",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "4xJrVeicyXjNqHE7jLDQ9gJZGovy3zVcVh1Ex2nXkS5j",
+  "marketId": 216963888421789,
+  "question": "TEN beats WSH?",
+  "side": "yes",
+  "score": "27-20",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873102",
+  "sha256": "c360b1f1aea7616ca5c831a84f0b99e61bfc9de1ef91ef26d94e9c83f77b9869",
+  "resolveSig": "4cdBwyPJ2WodTxdAa243zSWqp8P8rFF92Y7Y2JqAh5gqkfHqzGjCn43m6xN49WqmmvX8QRaJcHnwurtE1evnFrpT",
+  "memo": "sweat v1|event=401873102|market=4xJrVeicyXjNqHE7jLDQ9gJZGovy3zVcVh1Ex2nXkS5j|side=yes|score=27-20|sha256=c360b1f1aea7616ca5c831a84f0b99e61bfc9de1ef91ef26d94e9c83f77b9869",
+  "resolvedAt": "2026-12-06T22:17:18.240Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873102-winner.json"
+}

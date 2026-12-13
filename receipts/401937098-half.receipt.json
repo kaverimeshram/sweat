@@ -1,0 +1,18 @@
+{
+  "eventId": "401937098",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "E2bfK5FEUXVC3WcNfmQJJhRum5fvUEJLUX14X9graTEo",
+  "marketId": 91506873938043,
+  "question": "CLE leads ORL at half?",
+  "side": "no",
+  "score": "43-47",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937098",
+  "sha256": "acd288b1ea4fcabbf897b4d61dffb989d08ec7a563bca1db49f101266d7f2aa9",
+  "resolveSig": "4i2NzNswEz7N3AnPo9rNwNerW4DRubb9N2R93Ljj8RzwZxxA1RQRvnBf1EoQBXzX8WvnZRYfoiFeRhrjHgqk5zE6",
+  "memo": "sweat v1|event=401937098|market=E2bfK5FEUXVC3WcNfmQJJhRum5fvUEJLUX14X9graTEo|side=no|score=43-47|sha256=acd288b1ea4fcabbf897b4d61dffb989d08ec7a563bca1db49f101266d7f2aa9",
+  "resolvedAt": "2026-12-07T00:16:37.541Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937098-half.json"
+}

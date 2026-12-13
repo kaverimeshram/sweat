@@ -1,0 +1,18 @@
+{
+  "eventId": "401937096",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "3vNYtsSDVnqMocTVTpf7SG4pndttrwkTswQZp6WN1fRF",
+  "marketId": 171254727791638,
+  "question": "HOU beats PHX?",
+  "side": "yes",
+  "score": "121-110",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937096",
+  "sha256": "912232b45799baf6f386ccf01556e7d047ca07a0dde63c829cb35a54b287cc61",
+  "resolveSig": "5LwZWBWGY7S6bY2A4aJmtnYSvaAeQK8CGTAhhuCuQ9mB4s5wmziDHDnamPavPms8EC9RJPXEDC7vxTBn6G88qf6",
+  "memo": "sweat v1|event=401937096|market=3vNYtsSDVnqMocTVTpf7SG4pndttrwkTswQZp6WN1fRF|side=yes|score=121-110|sha256=912232b45799baf6f386ccf01556e7d047ca07a0dde63c829cb35a54b287cc61",
+  "resolvedAt": "2026-12-06T23:42:34.283Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937096-winner.json"
+}

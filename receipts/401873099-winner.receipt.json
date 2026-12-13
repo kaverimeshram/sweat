@@ -1,0 +1,18 @@
+{
+  "eventId": "401873099",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "52czKwz4sbMurrhmeBAN8XbaWHrNNpoHxJwebJiZXfUb",
+  "marketId": 249425078924142,
+  "question": "NO beats GB?",
+  "side": "no",
+  "score": "20-33",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873099",
+  "sha256": "7efc05bcc91406b3d583a9b9c15ebdd0ed0f66979dd24faacc314e0d6509840e",
+  "resolveSig": "4RsX2GLbMgmSNJG19ymW9knUDjoqGkuaJHtMGoidX5mBYutCbxcKoypwF9JN2AwrRBuFhY2LCJBMLRSjJHHbKMMz",
+  "memo": "sweat v1|event=401873099|market=52czKwz4sbMurrhmeBAN8XbaWHrNNpoHxJwebJiZXfUb|side=no|score=20-33|sha256=7efc05bcc91406b3d583a9b9c15ebdd0ed0f66979dd24faacc314e0d6509840e",
+  "resolvedAt": "2026-12-06T22:17:43.553Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873099-winner.json"
+}

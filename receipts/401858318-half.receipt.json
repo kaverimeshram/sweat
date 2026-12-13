@@ -1,0 +1,18 @@
+{
+  "eventId": "401858318",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "HHfWjt7K7eDZ7wQNYcaR6h5kNUpmK9cdiEsxXX1g44T3",
+  "marketId": 137634163581468,
+  "question": "MIA leads WAKE at half?",
+  "side": "yes",
+  "score": "24-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858318",
+  "sha256": "298700994e353fd59cb9a924918ffd1b12cfdd30757c3c0098621d3eb38c2d69",
+  "resolveSig": "4gjgvi1Zucw6iZpo5pAwutRJj5Y9gNcusG4H6m4yasRXHwfNrU5ufAeF7tikW2pRx7KkFaDDbUxteRyPoxtSunFt",
+  "memo": "sweat v1|event=401858318|market=HHfWjt7K7eDZ7wQNYcaR6h5kNUpmK9cdiEsxXX1g44T3|side=yes|score=24-17|sha256=298700994e353fd59cb9a924918ffd1b12cfdd30757c3c0098621d3eb38c2d69",
+  "resolvedAt": "2026-12-05T18:40:43.291Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401858318-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401873099",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "B8Zr41qVgetteq6S4YsPJPJH6d2nRHV4Y6AmhCRGHEin",
+  "marketId": 48867074035276,
+  "question": "NO leads GB at half?",
+  "side": "no",
+  "score": "10-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873099",
+  "sha256": "c23d8b49b063a02d599d10df147772da3c70b77658bcbc2014c3d8d3c62f4733",
+  "resolveSig": "33VMzkyJMALABwLJwzy7T63xCFzR6FDC56Zwg1vfQPuAH3iQPAdACc6dU5CmPv5Ykm1hzTKdj6rGdygjb3ib7HaS",
+  "memo": "sweat v1|event=401873099|market=B8Zr41qVgetteq6S4YsPJPJH6d2nRHV4Y6AmhCRGHEin|side=no|score=10-10|sha256=c23d8b49b063a02d599d10df147772da3c70b77658bcbc2014c3d8d3c62f4733",
+  "resolvedAt": "2026-12-06T19:30:41.576Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873099-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401937101",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "AhBQMo6Hf2F1qaxDAaGSw1ajM1knZXqg1BMipBsduKQg",
+  "marketId": 69775217782375,
+  "question": "OKC leads LAL at half?",
+  "side": "no",
+  "score": "58-61",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
+  "sha256": "da0a01ec6e8a700d28c3f952410172a87c7bdf70436b03556f8bb8aa3cf430c0",
+  "resolveSig": "QLQiCzP3xji8hDdX68DCKWYqY99kQiU3vcVM6g9MqqjLeyEtKoS16VutMVQgo9rY5E7KWisNvgKkc6azsx6u25q",
+  "memo": "sweat v1|event=401937101|market=AhBQMo6Hf2F1qaxDAaGSw1ajM1knZXqg1BMipBsduKQg|side=no|score=58-61|sha256=da0a01ec6e8a700d28c3f952410172a87c7bdf70436b03556f8bb8aa3cf430c0",
+  "resolvedAt": "2026-12-07T01:07:58.974Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937101-half.json"
+}

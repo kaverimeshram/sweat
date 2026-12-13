@@ -1,0 +1,18 @@
+{
+  "eventId": "401873100",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "AUtHd7K4cshn54N85SMPUCuBhd2sazETmN9zZi8x9GBo",
+  "marketId": 30421963417663,
+  "question": "CHI leads JAX at half?",
+  "side": "yes",
+  "score": "10-9",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873100",
+  "sha256": "cee6f076e9fe1a95f289427f35a10d3b290aafe41746949a38be3f2ad0dee068",
+  "resolveSig": "2GE9hkewd2vGCLVK7HngvtXdA3d3xMNxDAgpR1VKxceo6GZXbzaKFDRhvV3WSNShb2uqXeq9J2heYXR6HSSGNXSC",
+  "memo": "sweat v1|event=401873100|market=AUtHd7K4cshn54N85SMPUCuBhd2sazETmN9zZi8x9GBo|side=yes|score=10-9|sha256=cee6f076e9fe1a95f289427f35a10d3b290aafe41746949a38be3f2ad0dee068",
+  "resolvedAt": "2026-12-06T19:40:24.298Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873100-half.json"
+}

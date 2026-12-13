@@ -1,0 +1,18 @@
+{
+  "eventId": "401937097",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "E5ByYUggTmZUTgP53L33q9hC3RJgUei1AFYyTFVedyBx",
+  "marketId": 199703572254816,
+  "question": "UTAH beats MIL?",
+  "side": "yes",
+  "score": "136-109",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+  "sha256": "6116bd4a0f3c4a52717655fb08bf810281cad13e97a15994fef7bb0e4f1306b0",
+  "resolveSig": "22ay9JvderDKBUcusnnXYiGnRRsCh5YN4Vrqadb3cQdJwt2mthCy4u2LuafrMr56S9qVb7C1T5E6KCyUT33HwGff",
+  "memo": "sweat v1|event=401937097|market=E5ByYUggTmZUTgP53L33q9hC3RJgUei1AFYyTFVedyBx|side=yes|score=136-109|sha256=6116bd4a0f3c4a52717655fb08bf810281cad13e97a15994fef7bb0e4f1306b0",
+  "resolvedAt": "2026-12-07T00:38:21.890Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937097-winner.json"
+}

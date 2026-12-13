@@ -1,0 +1,18 @@
+{
+  "eventId": "401869532",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "415iSYeWswS1KT6K6iDURCZnhP8YsiVwYZCanPRijStP",
+  "marketId": 229119778617748,
+  "question": "UTSA beats UNT?",
+  "side": "yes",
+  "score": "39-38",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869532",
+  "sha256": "86eb2f40133a41d13efbdcd68562ef32179c069a1684f39df6608b542e85c257",
+  "resolveSig": "4vKV9yBCQeSVqPgyTTFfCm7ZJsWiMkyWdVR5nGBSKQjr16qEtb7yRNP9TU8k6d1FzCRumsWqzUzJDWs9oCuoH6tY",
+  "memo": "sweat v1|event=401869532|market=415iSYeWswS1KT6K6iDURCZnhP8YsiVwYZCanPRijStP|side=yes|score=39-38|sha256=86eb2f40133a41d13efbdcd68562ef32179c069a1684f39df6608b542e85c257",
+  "resolvedAt": "2026-12-06T05:07:59.934Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869532-winner.json"
+}

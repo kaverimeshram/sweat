@@ -1,0 +1,18 @@
+{
+  "eventId": "401937100",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "GrPmgXA1k3dNRq6qyb2kwrFaPrnU9a6rHJAMRz9WBDGi",
+  "marketId": 151322043389230,
+  "question": "MIN leads LAC at half?",
+  "side": "yes",
+  "score": "50-44",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937100",
+  "sha256": "106bf56d08861a95a4407813e10a0b3314a5385f72715d4ad63e33b044dd9a84",
+  "resolveSig": "5ochox6GDG3Rpnj5a2z4JGNhWTB7hsLZzEwHK8mi6H8QuTxtQmrBJcYsaVgkGcyHxKL88NPvgJECFbqSzHpk8JXp",
+  "memo": "sweat v1|event=401937100|market=GrPmgXA1k3dNRq6qyb2kwrFaPrnU9a6rHJAMRz9WBDGi|side=yes|score=50-44|sha256=106bf56d08861a95a4407813e10a0b3314a5385f72715d4ad63e33b044dd9a84",
+  "resolvedAt": "2026-12-07T01:17:47.548Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937100-half.json"
+}

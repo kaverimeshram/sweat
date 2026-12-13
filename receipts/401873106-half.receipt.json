@@ -1,0 +1,18 @@
+{
+  "eventId": "401873106",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "CP8v1nWY3WJxM2R4teAKEehc85njY6njBjnTwDDNCnND",
+  "marketId": 174215942533373,
+  "question": "MIN leads CAR at half?",
+  "side": "yes",
+  "score": "20-0",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873106",
+  "sha256": "c1b114b4761617db44c358e4622cd7e0d755acf9e438fc057eaa368db9bda74d",
+  "resolveSig": "1285gaNr6EiHMSWvPy3sN9z9PNxZWzxWRSgW4M94xH3WHFKgaLQp9oWK3yUySziNkZPwiY4zh3uVVuoA4FKb54aV",
+  "memo": "sweat v1|event=401873106|market=CP8v1nWY3WJxM2R4teAKEehc85njY6njBjnTwDDNCnND|side=yes|score=20-0|sha256=c1b114b4761617db44c358e4622cd7e0d755acf9e438fc057eaa368db9bda74d",
+  "resolvedAt": "2026-12-06T23:43:14.536Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873106-half.json"
+}

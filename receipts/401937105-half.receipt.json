@@ -1,0 +1,18 @@
+{
+  "eventId": "401937105",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "7W5svJ84HpgrFhqYrwxmj3tkzpMeSjHpqHtxdSdrTb5P",
+  "marketId": 273823263584976,
+  "question": "CHI leads BKN at half?",
+  "side": "no",
+  "score": "53-63",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937105",
+  "sha256": "d199d0e1db23595a7e4b923c34ce8d4fcdae8280d238024777c368f67aec2ae2",
+  "resolveSig": "51dFZqQ5NTBCz1T7ijrjD4DGdRHeFizb5ziCCHQqBtdaGTZkbk7Fpeqia5pY6AeGATRbyz3ApiyCUrqYc3swBXRt",
+  "memo": "sweat v1|event=401937105|market=7W5svJ84HpgrFhqYrwxmj3tkzpMeSjHpqHtxdSdrTb5P|side=no|score=53-63|sha256=d199d0e1db23595a7e4b923c34ce8d4fcdae8280d238024777c368f67aec2ae2",
+  "resolvedAt": "2026-12-08T04:40:52.380Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937105-half.json"
+}

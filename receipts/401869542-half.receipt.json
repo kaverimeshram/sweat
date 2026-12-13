@@ -1,0 +1,18 @@
+{
+  "eventId": "401869542",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "6fSgpt1qXxav8F2qeqhP82gvUMsBcRpXRMLWZDMBrhFB",
+  "marketId": 8753854128313,
+  "question": "BOIS leads SDSU at half?",
+  "side": "yes",
+  "score": "21-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869542",
+  "sha256": "2edbaf89ab6b4dd40fee1ee3d7cd792c92cf7666887ba85f02777f40e6d719bf",
+  "resolveSig": "NeGgZNZ83AEW115dk51yJKJuJh4cyYwKEJshWEGkWibrrQAr1zjUErKNKwFcbjLhtsjtpfeDGurUSBV8d8FRpT1",
+  "memo": "sweat v1|event=401869542|market=6fSgpt1qXxav8F2qeqhP82gvUMsBcRpXRMLWZDMBrhFB|side=yes|score=21-3|sha256=2edbaf89ab6b4dd40fee1ee3d7cd792c92cf7666887ba85f02777f40e6d719bf",
+  "resolvedAt": "2026-12-05T04:14:05.521Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869542-half.json"
+}

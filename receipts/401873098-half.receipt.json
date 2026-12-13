@@ -1,0 +1,18 @@
+{
+  "eventId": "401873098",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "3qEsKxWETb6k1g8aSLZTDueUf4GZLFa2iFGpu9WkXasS",
+  "marketId": 199656775216053,
+  "question": "ATL leads DET at half?",
+  "side": "no",
+  "score": "2-7",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873098",
+  "sha256": "489d37b7499de3f7f68d30f929a77bcd59f844453de121b6cc9373ffba834c62",
+  "resolveSig": "22JCaDfxXVoP4crbRGzGxmnXwZ2Zuv5FNGq3SyJNx4FKF57EwfM3XVRMfQ33pu2zwr8j4HYNe4wWCvGd61277s7m",
+  "memo": "sweat v1|event=401873098|market=3qEsKxWETb6k1g8aSLZTDueUf4GZLFa2iFGpu9WkXasS|side=no|score=2-7|sha256=489d37b7499de3f7f68d30f929a77bcd59f844453de121b6cc9373ffba834c62",
+  "resolvedAt": "2026-12-06T19:35:37.288Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873098-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401937105",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "7iy55b91TuKPbNG5WtK8qWZUqkh2JDDzeTxrCMUyDNFr",
+  "marketId": 211082941384022,
+  "question": "CHI beats BKN?",
+  "side": "no",
+  "score": "91-118",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937105",
+  "sha256": "9057eb554a36dc1f33171efc488f05cf7cb2db535f1d25aa863375fc920650bf",
+  "resolveSig": "4G5YW3hrRzjYjBNvTswrUW7UfjLHrcq6dG1E2eUPtoUthhbMa16wnpZ5nwJwWzpfmHQ66tz3yWjGqz7tC11Awe2T",
+  "memo": "sweat v1|event=401937105|market=7iy55b91TuKPbNG5WtK8qWZUqkh2JDDzeTxrCMUyDNFr|side=no|score=91-118|sha256=9057eb554a36dc1f33171efc488f05cf7cb2db535f1d25aa863375fc920650bf",
+  "resolvedAt": "2026-12-08T04:41:29.597Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937105-winner.json"
+}

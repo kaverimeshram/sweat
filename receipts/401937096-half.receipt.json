@@ -1,0 +1,18 @@
+{
+  "eventId": "401937096",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "FesBPXnmn15UnJxa8LokWzQzw3iDxs5tHAugzNyS7X3s",
+  "marketId": 110093942051388,
+  "question": "HOU leads PHX at half?",
+  "side": "yes",
+  "score": "72-51",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937096",
+  "sha256": "0944511937862278d2d75be3d52f451ecac1913fefa1aa9dcc7f45ff790da46e",
+  "resolveSig": "2Mt3Pm3xoc7WbWr5ydzRYkj2XmP23rwU41B3REFSZmmakEJXQ9gSMaAePCKJauhm7HQ67MNCtrmqD1dzWe7tKMyF",
+  "memo": "sweat v1|event=401937096|market=FesBPXnmn15UnJxa8LokWzQzw3iDxs5tHAugzNyS7X3s|side=yes|score=72-51|sha256=0944511937862278d2d75be3d52f451ecac1913fefa1aa9dcc7f45ff790da46e",
+  "resolvedAt": "2026-12-06T22:35:40.133Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937096-half.json"
+}

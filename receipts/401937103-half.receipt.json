@@ -1,0 +1,18 @@
+{
+  "eventId": "401937103",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "Fx9VD57tjFPMG89u8xGWfQv9dukiJH7mSW2LSKpCTzGC",
+  "marketId": 127851547316808,
+  "question": "IND leads MIA at half?",
+  "side": "yes",
+  "score": "74-70",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+  "sha256": "913846ddc88d3605b18962ed88f56e4ac1903973d3ea9f0b25bb4fa3c097b620",
+  "resolveSig": "237eAuoPU2cJDk178aixpZKS154c9KayoN89v4nozEzKq6g2Tf9vAB6gU4foNWezkQPsJCePCp872b3E2BWzxJdm",
+  "memo": "sweat v1|event=401937103|market=Fx9VD57tjFPMG89u8xGWfQv9dukiJH7mSW2LSKpCTzGC|side=yes|score=74-70|sha256=913846ddc88d3605b18962ed88f56e4ac1903973d3ea9f0b25bb4fa3c097b620",
+  "resolvedAt": "2026-12-08T04:41:01.343Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937103-half.json"
+}

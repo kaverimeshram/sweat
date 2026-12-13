@@ -1,0 +1,18 @@
+{
+  "eventId": "401869533",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "91wHFKooN1rJvZjqiVQRJDbFhbUYSpaMyZtTpeqZy8kH",
+  "marketId": 44798982646687,
+  "question": "UTAH beats TTU?",
+  "side": "yes",
+  "score": "34-33",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869533",
+  "sha256": "0d018bd08a5867538fa544885fa584163815996409cce0747e0ed87bd524d0f5",
+  "resolveSig": "4AFBUcXgwvrisLmEtPAJVFg4yDfTEw5DczSvDFALqjEnqMY1NngiNSjXEEwoH5tcapk3uaix8woN1LC66hsbksie",
+  "memo": "sweat v1|event=401869533|market=91wHFKooN1rJvZjqiVQRJDbFhbUYSpaMyZtTpeqZy8kH|side=yes|score=34-33|sha256=0d018bd08a5867538fa544885fa584163815996409cce0747e0ed87bd524d0f5",
+  "resolvedAt": "2026-12-05T05:02:19.667Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869533-winner.json"
+}

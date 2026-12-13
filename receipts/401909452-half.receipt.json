@@ -1,0 +1,18 @@
+{
+  "eventId": "401909452",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "AECQNpMr4nTooj8ovxrYTLaYXX8NZ1Tzoy6PrHQAWyLX",
+  "marketId": 14087422049991,
+  "question": "DET leads BOS at half?",
+  "side": "yes",
+  "score": "59-51",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909452",
+  "sha256": "e8ef5ccb91e9113f93e555fcd31ef4204637251792e9d5d926bada9ba236a6a7",
+  "resolveSig": "4Y6BHFrrs6TPq8E8QVp6bC7jHENetVMjWKw8BMgf9fzKoeGi4RAM8h8bfuL38Xk72ZtLCMs4rbpbPPHGq8dUqeBb",
+  "memo": "sweat v1|event=401909452|market=AECQNpMr4nTooj8ovxrYTLaYXX8NZ1Tzoy6PrHQAWyLX|side=yes|score=59-51|sha256=e8ef5ccb91e9113f93e555fcd31ef4204637251792e9d5d926bada9ba236a6a7",
+  "resolvedAt": "2026-12-06T01:40:48.964Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909452-half.json"
+}

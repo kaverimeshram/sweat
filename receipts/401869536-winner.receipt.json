@@ -1,0 +1,18 @@
+{
+  "eventId": "401869536",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "MzqNPUt5D4csRURatG4zJWFrn4VV5vn2UXzwuNfP4Cz",
+  "marketId": 68751838938341,
+  "question": "BUFF beats TOL?",
+  "side": "no",
+  "score": "16-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869536",
+  "sha256": "e80ec36dfecca4947616e689424ebfc6e7f94cc89c42012456462be96eb27256",
+  "resolveSig": "29pLcLJdF6JQUgc1JtUAQzndAjZRvEKuyv5Le76PC9J5w2ZL7dmfbTb5JAvFgerb2xTbYGZ93xABfMQvuj4YX8qj",
+  "memo": "sweat v1|event=401869536|market=MzqNPUt5D4csRURatG4zJWFrn4VV5vn2UXzwuNfP4Cz|side=no|score=16-17|sha256=e80ec36dfecca4947616e689424ebfc6e7f94cc89c42012456462be96eb27256",
+  "resolvedAt": "2026-12-05T20:49:07.106Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869536-winner.json"
+}

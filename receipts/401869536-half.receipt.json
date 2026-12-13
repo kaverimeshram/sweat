@@ -1,0 +1,18 @@
+{
+  "eventId": "401869536",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "avs4Q7Wm4KbsVTL8H5Tx5eBJyf4Cxvc4FJt25eTC4PP",
+  "marketId": 61382011865593,
+  "question": "BUFF leads TOL at half?",
+  "side": "no",
+  "score": "0-7",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869536",
+  "sha256": "20da7e088b4fb847d71744a6b35b5917a0adce4efd36bf70f5678ebc975d215b",
+  "resolveSig": "TrB6CR2D6EVgn5LQUxfBEV6yxLByG7roLqqWmTRoP9ZGMpM4o9opQHKJwCy4rdZdwAt5131HrA7QkL56dSbnBry",
+  "memo": "sweat v1|event=401869536|market=avs4Q7Wm4KbsVTL8H5Tx5eBJyf4Cxvc4FJt25eTC4PP|side=no|score=0-7|sha256=20da7e088b4fb847d71744a6b35b5917a0adce4efd36bf70f5678ebc975d215b",
+  "resolvedAt": "2026-12-05T18:44:06.590Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869536-half.json"
+}

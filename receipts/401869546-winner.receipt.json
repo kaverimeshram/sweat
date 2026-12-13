@@ -1,0 +1,18 @@
+{
+  "eventId": "401869546",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "FwqnccpKCjmiARtSWmRRt9bMsfy2iTwMY5VqNtkdSKKU",
+  "marketId": 93227171849251,
+  "question": "GASO beats LT?",
+  "side": "yes",
+  "score": "41-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546",
+  "sha256": "44b8ab5baf94c10e582890ac9e1e8a646c2496390a558344e9f4af010a77d478",
+  "resolveSig": "2R54DFgWfWC7Ux7rfQf4BYTn97qamSwjYWD8XyeCgJc94tV1bcRgHW3vVRT8sGgyorEKYRNZTdrY9c3mBqff1Bx6",
+  "memo": "sweat v1|event=401869546|market=FwqnccpKCjmiARtSWmRRt9bMsfy2iTwMY5VqNtkdSKKU|side=yes|score=41-17|sha256=44b8ab5baf94c10e582890ac9e1e8a646c2496390a558344e9f4af010a77d478",
+  "resolvedAt": "2026-12-05T04:14:08.923Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869546-winner.json"
+}

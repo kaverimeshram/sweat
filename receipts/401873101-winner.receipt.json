@@ -1,0 +1,18 @@
+{
+  "eventId": "401873101",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "AL9Cwxwz7Zkj2j6zB59eUZ7JnHUEVgDo5gTL3xofZ5eB",
+  "marketId": 110567886482322,
+  "question": "TB beats LAC?",
+  "side": "yes",
+  "score": "20-12",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873101",
+  "sha256": "d274d5606ee94e860d731f57d8f13f6f57d2cf8cce419f3d843172e7d9a0ddec",
+  "resolveSig": "4TvPAq7HtqJ4LkaD52pQfwTcKydASHaHggGixhN2gdxZ91vYoxuaEUojUqpXNcNvnVsXpBPjdbT1QEN5kRL2mXLt",
+  "memo": "sweat v1|event=401873101|market=AL9Cwxwz7Zkj2j6zB59eUZ7JnHUEVgDo5gTL3xofZ5eB|side=yes|score=20-12|sha256=d274d5606ee94e860d731f57d8f13f6f57d2cf8cce419f3d843172e7d9a0ddec",
+  "resolvedAt": "2026-12-06T22:34:38.188Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873101-winner.json"
+}

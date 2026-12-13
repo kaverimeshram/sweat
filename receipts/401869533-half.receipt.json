@@ -1,0 +1,18 @@
+{
+  "eventId": "401869533",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "8EXrp1KUtjPpsQ2jnGScEeWNy7sfqaQdAxhPKjUycrNh",
+  "marketId": 151882077980324,
+  "question": "UTAH leads TTU at half?",
+  "side": "no",
+  "score": "14-20",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869533",
+  "sha256": "2ac07960e8c8cda8ef889c20ffdb9ed9c1fc829003def5fc0088b70175ea1cd7",
+  "resolveSig": "A5dDnDcd3S9WhVGpzCpNNd84rNgHskcCjVWmB6ro1fuhNnCzHxEcey3RgdgFgQDx6qEWPuctQwibQ13UueNi6JY",
+  "memo": "sweat v1|event=401869533|market=8EXrp1KUtjPpsQ2jnGScEeWNy7sfqaQdAxhPKjUycrNh|side=no|score=14-20|sha256=2ac07960e8c8cda8ef889c20ffdb9ed9c1fc829003def5fc0088b70175ea1cd7",
+  "resolvedAt": "2026-12-05T04:14:06.712Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869533-half.json"
+}

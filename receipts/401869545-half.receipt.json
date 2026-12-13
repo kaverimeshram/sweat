@@ -1,0 +1,18 @@
+{
+  "eventId": "401869545",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "4tGeSx3zQYiA8YXTzAtyuRi3ucsB9uonRMUsC4NCQPwr",
+  "marketId": 221649940119154,
+  "question": "UGA leads TEX at half?",
+  "side": "yes",
+  "score": "24-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869545",
+  "sha256": "4ce388b965aa69aa220988bdab9f7d661207fe2f6707b17bc53ab142684c87d6",
+  "resolveSig": "5yDAiTaYxr7qhF7E3DuhhUYPYp1iC7EysjCg22hYfPRERtVNv2FpDLsCkNyfFFojExdmfT5Gatm6j6mKiXDs5Ask",
+  "memo": "sweat v1|event=401869545|market=4tGeSx3zQYiA8YXTzAtyuRi3ucsB9uonRMUsC4NCQPwr|side=yes|score=24-10|sha256=4ce388b965aa69aa220988bdab9f7d661207fe2f6707b17bc53ab142684c87d6",
+  "resolvedAt": "2026-12-05T22:55:09.121Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869545-half.json"
+}

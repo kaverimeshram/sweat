@@ -1,0 +1,18 @@
+{
+  "eventId": "401937100",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "7i6Rf1zxSozgNPVZe9xY72d9ypVuMeoeHNDiYbUWHFC6",
+  "marketId": 101328820693117,
+  "question": "MIN beats LAC?",
+  "side": "yes",
+  "score": "105-104",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937100",
+  "sha256": "25b3e36447c8f6c3eddbbc706d734bd9e4ebc7f7d768f95521b9fe23799a5738",
+  "resolveSig": "5gScAsSyHb8PvU7RJ7HM1NcDVwd8rShjmp39o717pkJvyVtDanH9TEmQaxMeFKVHpzH78iBRMFCXCCs2fr9pcd2G",
+  "memo": "sweat v1|event=401937100|market=7i6Rf1zxSozgNPVZe9xY72d9ypVuMeoeHNDiYbUWHFC6|side=yes|score=105-104|sha256=25b3e36447c8f6c3eddbbc706d734bd9e4ebc7f7d768f95521b9fe23799a5738",
+  "resolvedAt": "2026-12-07T02:50:19.370Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937100-winner.json"
+}

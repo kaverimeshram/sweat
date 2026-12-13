@@ -1,0 +1,18 @@
+{
+  "eventId": "401873106",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "26BG7Uq7mBXVwBrjDX6BzjmRHAWVaYbaN1YoTHbhSVwz",
+  "marketId": 139228684730244,
+  "question": "MIN beats CAR?",
+  "side": "yes",
+  "score": "30-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873106",
+  "sha256": "a58e0e3bc69a66938faa372c1181f5aebebc06dfcf7b58f575c98fbb13e80b30",
+  "resolveSig": "5ENrMvD1d5n4w7SJzrc8cMVpsqmxwTxNhWDJWEBnnbLqfnSndUPNxtfvKWJy7ociXo3h7qTNaJAiws6236tpx9Kd",
+  "memo": "sweat v1|event=401873106|market=26BG7Uq7mBXVwBrjDX6BzjmRHAWVaYbaN1YoTHbhSVwz|side=yes|score=30-17|sha256=a58e0e3bc69a66938faa372c1181f5aebebc06dfcf7b58f575c98fbb13e80b30",
+  "resolvedAt": "2026-12-07T00:38:16.998Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873106-winner.json"
+}

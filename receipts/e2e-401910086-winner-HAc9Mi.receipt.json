@@ -1,0 +1,18 @@
+{
+  "eventId": "401910086",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "HAc9MiAzChyQpebc77cX6pnDJr4ifpbLWhgMCbbR6ZVA",
+  "marketId": 166426086650566,
+  "question": "MIA beats WSH?",
+  "side": "yes",
+  "score": "125-121",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
+  "sha256": "bfe45be612ef71e0cd5b6b87993ba0ab2c846b3e8c921809786f5f70a51f3331",
+  "resolveSig": "4MXF96HXZu5UoCsqCxjQAayKBWUmxMyCULtvCsNW4H3H19VAiaMVdeF4EQ2a1RDgpDx3rxvGwxdtbdqreSx1X4N4",
+  "memo": "sweat v1|event=401910086|market=HAc9MiAzChyQpebc77cX6pnDJr4ifpbLWhgMCbbR6ZVA|side=yes|score=125-121|sha256=bfe45be612ef71e0cd5b6b87993ba0ab2c846b3e8c921809786f5f70a51f3331",
+  "resolvedAt": "2026-12-08T05:19:30.115Z",
+  "claimers": 0,
+  "e2e": true,
+  "file": "e2e-401910086-winner-HAc9Mi.json"
+}

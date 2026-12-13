@@ -1,0 +1,18 @@
+{
+  "eventId": "401937097",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "BzwDCyNgytMJue7LarJMsFdmwfWy4ozT2LG1MgNptKJ3",
+  "marketId": 253433139636143,
+  "question": "UTAH leads MIL at half?",
+  "side": "yes",
+  "score": "62-59",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+  "sha256": "a11264d1a863762d8eb162c1c4fdacf265f8df7088627edb02182c08421d87e5",
+  "resolveSig": "44mrRiaGn8H8DoLfrgfEzKvWeXJH2QzX5csY4nDtyPRrEbSbiuxkxb1nWCUuWJ4gxWwjXessaY41sKqCWWuRrqNZ",
+  "memo": "sweat v1|event=401937097|market=BzwDCyNgytMJue7LarJMsFdmwfWy4ozT2LG1MgNptKJ3|side=yes|score=62-59|sha256=a11264d1a863762d8eb162c1c4fdacf265f8df7088627edb02182c08421d87e5",
+  "resolvedAt": "2026-12-06T23:43:11.696Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937097-half.json"
+}

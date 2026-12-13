@@ -1,0 +1,44 @@
+{
+  "wallets": [
+    {
+      "wallet": "F3rprDWaiSohXoGSjKfppf9kJHZaQMeMNuKzQmQKBY2x",
+      "note": "UI builder test burner"
+    },
+    {
+      "wallet": "2CWyXfr5mwW24wdLT6ZJ5gXSHV9nk2wSVxkJ8jDVZpey",
+      "note": "builder browser burner (deepsurge profile), dripped 23:30Z"
+    },
+    {
+      "wallet": "DPstE6vyGh1cpf7LMopoZdmPRTw81QocNxzjouuvtRbd",
+      "note": "UI builder browser burner, dripped 23:13Z"
+    },
+    {
+      "wallet": "AAtytSD33wKvWa1WjHgijV7KCurqGi8H6fEyVAuntgeC",
+      "note": "trades 21:55-21:58Z, before the app had any public URL: a local build session"
+    },
+    {
+      "wallet": "CNybWasrbLAsG2J45KLzvGL8jV4qBvixQhkqYdMmCqzF",
+      "note": "round-1 verifier burner"
+    },
+    {
+      "wallet": "89RnBsp78usZiRjbuXMNCCg4YGk3munxuJMHbGYuJ8dz",
+      "note": "e2e trader (.keys/trader.json)"
+    },
+    {
+      "wallet": "DbFhDs2CT4cfpsB8FjNVntHsn8q7aLonaSY8dWxbVKe2",
+      "note": "round-2 verifier e2e trader"
+    },
+    {
+      "wallet": "DExPxH2XFSayVHcbNYQ3C2DsLR2HMYXr8BA3v7nSf4s8",
+      "note": "fresh-burner drip proof in the deepsurge browser, 2026-12-07"
+    },
+    {
+      "wallet": "5YEkFZb7rmuWzhDU6qPVZPgGwZBmvFjAmn9eKb8XckNN",
+      "note": "fresh keypair drip proof (.keys/fresh-test.json)"
+    },
+    {
+      "wallet": "GXzjRsmDdLBqrwGjUUTTVam1t9PgCQEbRDtvbE3h7bWE",
+      "note": "drip sponsor (.keys/sponsor.json)"
+    }
+  ]
+}

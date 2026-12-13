@@ -1,0 +1,18 @@
+{
+  "eventId": "401937106",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "DHLy5is7RXQUhGsM1JHWmM6X34GaQTokuD5azD2a2NPx",
+  "marketId": 143042820262231,
+  "question": "NO leads GS at half?",
+  "side": "no",
+  "score": "54-56",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106",
+  "sha256": "eaf7f9fede57c94102242a8f8e074950e6ed531a21526cb084330836efd98e9f",
+  "resolveSig": "2sXmj9GHiUJdHHonB5EiTV2qACSX6sN9MYnf38AuFLBd15LzNN4bBmeoSWTTd13BU5pNxcqZqQLCQBmGwcf1dNzA",
+  "memo": "sweat v1|event=401937106|market=DHLy5is7RXQUhGsM1JHWmM6X34GaQTokuD5azD2a2NPx|side=no|score=54-56|sha256=eaf7f9fede57c94102242a8f8e074950e6ed531a21526cb084330836efd98e9f",
+  "resolvedAt": "2026-12-08T04:41:39.680Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937106-half.json"
+}

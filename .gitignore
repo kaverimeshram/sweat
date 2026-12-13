@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*
+!.env.example
+.keys/
+.progress/
+keeper.json
+state/
+receipts/*.tmp
+*.log.tmp
+.vercel
+.next
+next-env.d.ts
+*.tsbuildinfo

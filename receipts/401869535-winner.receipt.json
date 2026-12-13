@@ -1,0 +1,18 @@
+{
+  "eventId": "401869535",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "EXg989FmaJDttYykg9vAqG9guzb4wQBd45caz56yELgn",
+  "marketId": 231384818424058,
+  "question": "LIB beats JXST?",
+  "side": "no",
+  "score": "17-20",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869535",
+  "sha256": "9b1601540decd04d020407b8de1acf6f240a7ef1e5464f0e3e8697b188369704",
+  "resolveSig": "49ewUpPRb7YAQC8ezoALWHLCroc3hEDf6nnSgQTCpPeA7BhBwvgxC4wz4J5opRFcUoG9yXvHAABSNC4ZLdQwmNqF",
+  "memo": "sweat v1|event=401869535|market=EXg989FmaJDttYykg9vAqG9guzb4wQBd45caz56yELgn|side=no|score=17-20|sha256=9b1601540decd04d020407b8de1acf6f240a7ef1e5464f0e3e8697b188369704",
+  "resolvedAt": "2026-12-05T03:44:31.287Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869535-winner.json"
+}

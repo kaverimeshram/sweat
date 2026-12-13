@@ -1,0 +1,18 @@
+{
+  "eventId": "401873108",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "6BiTKkLezHchwrt41zYkDNAXW2FawUn4vLc1RHDfTxdT",
+  "marketId": 217564403547009,
+  "question": "SEA beats DAL?",
+  "side": "yes",
+  "score": "36-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873108",
+  "sha256": "a9716cd849e1e2b2f6a03e9292f694525f350d3913caf7cbe7695baa6bae4d65",
+  "resolveSig": "4b7W6SdSDrrzLcGSD7NmumHk99GB5VczQYHzNAjE1YGHmrByietmaPHbyPpMeHBuKeD6JTs5HEekZrKKFLfG88xF",
+  "memo": "sweat v1|event=401873108|market=6BiTKkLezHchwrt41zYkDNAXW2FawUn4vLc1RHDfTxdT|side=yes|score=36-10|sha256=a9716cd849e1e2b2f6a03e9292f694525f350d3913caf7cbe7695baa6bae4d65",
+  "resolvedAt": "2026-12-08T04:41:26.556Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873108-winner.json"
+}

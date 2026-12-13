@@ -1,0 +1,18 @@
+{
+  "eventId": "401937102",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "2Z9aGhozLW3g1Ko1mPVbC3K9HwBHoxEnC5NkX2cXZy3h",
+  "marketId": 41965030917300,
+  "question": "DEN leads SAC at half?",
+  "side": "yes",
+  "score": "58-38",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+  "sha256": "ffc3de1319149daa13abcc9386578bc1a97d066e1e2c7b21671754391714639d",
+  "resolveSig": "66vKpgYbc7PJaW5n8qeVqdALi3TB1PM4yRLUJf1HTfGcYKBXdnwyyvaj2KFfN9BxSzyEYaHnLecVogwtDMqTnGhs",
+  "memo": "sweat v1|event=401937102|market=2Z9aGhozLW3g1Ko1mPVbC3K9HwBHoxEnC5NkX2cXZy3h|side=yes|score=58-38|sha256=ffc3de1319149daa13abcc9386578bc1a97d066e1e2c7b21671754391714639d",
+  "resolvedAt": "2026-12-07T03:07:41.062Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937102-half.json"
+}

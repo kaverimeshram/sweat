@@ -1,0 +1,18 @@
+{
+  "eventId": "401937099",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "FUR9YswBuGV7VKKPTEW2juCWBmm94EZPMopRa19ZNMJz",
+  "marketId": 271492081639643,
+  "question": "NY leads WSH at half?",
+  "side": "yes",
+  "score": "56-55",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
+  "sha256": "e9a88efbf2c4621ce888c49c7f6942f2421932b387dabf7c1f4c01e15e006d00",
+  "resolveSig": "2h79xP344UxMTDZL6zMUJaVQviXLJYhH1JMWmGAJkktA4EEskZSqTv4PKeRTZoEQAYnighxttdD26VpbYg13wRSf",
+  "memo": "sweat v1|event=401937099|market=FUR9YswBuGV7VKKPTEW2juCWBmm94EZPMopRa19ZNMJz|side=yes|score=56-55|sha256=e9a88efbf2c4621ce888c49c7f6942f2421932b387dabf7c1f4c01e15e006d00",
+  "resolvedAt": "2026-12-07T00:16:39.073Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937099-half.json"
+}

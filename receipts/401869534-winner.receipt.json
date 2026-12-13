@@ -1,0 +1,18 @@
+{
+  "eventId": "401869534",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "82GwZCvWT5WwgdnbkmvoUMEvoBGnvH9iEwX7fztPPsNh",
+  "marketId": 186483644673257,
+  "question": "IU beats UCLA?",
+  "side": "yes",
+  "score": "31-21",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869534",
+  "sha256": "4025d52a87109701e32c2564843a17b35e13c2943c05389e2cd17950dabfbf53",
+  "resolveSig": "2BidQMeFnHEmrn8kyM3zCwD5qh6vXdzek18Nq9wAZ6i4trBHVVANLDwAoXNmv8cxHzyMiTVeFxWWufaM8BfiLn2r",
+  "memo": "sweat v1|event=401869534|market=82GwZCvWT5WwgdnbkmvoUMEvoBGnvH9iEwX7fztPPsNh|side=yes|score=31-21|sha256=4025d52a87109701e32c2564843a17b35e13c2943c05389e2cd17950dabfbf53",
+  "resolvedAt": "2026-12-06T04:34:33.917Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869534-winner.json"
+}

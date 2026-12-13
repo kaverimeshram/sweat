@@ -1,0 +1,18 @@
+{
+  "eventId": "401873097",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "EShrimbqce23o8RdUPPSwGtVa9VLeUcLQkKX3ATUEvur",
+  "marketId": 249915707103814,
+  "question": "CLE beats CIN?",
+  "side": "yes",
+  "score": "27-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873097",
+  "sha256": "2db20f20349ce36db0d300b9f980c12114cd737e34f32b480f1bc969f73fbf26",
+  "resolveSig": "3YWWNYxarzhh93dgHMXuLJGUAbX7rsuhRYKmb3uaxfcWzWVbX5rLPrXXv5cgq2vS6ed3cGm1PTFpcQNRhFebuCGv",
+  "memo": "sweat v1|event=401873097|market=EShrimbqce23o8RdUPPSwGtVa9VLeUcLQkKX3ATUEvur|side=yes|score=27-10|sha256=2db20f20349ce36db0d300b9f980c12114cd737e34f32b480f1bc969f73fbf26",
+  "resolvedAt": "2026-12-06T22:35:03.313Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873097-winner.json"
+}

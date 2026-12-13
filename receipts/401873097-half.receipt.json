@@ -1,0 +1,18 @@
+{
+  "eventId": "401873097",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "DS8H4h3SAqGrk576PBujngTiCzbTKNiM6EyU2mu1FF86",
+  "marketId": 177854973456115,
+  "question": "CLE leads CIN at half?",
+  "side": "yes",
+  "score": "14-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873097",
+  "sha256": "b02ae37b3d9c2482ad8eaf52d567928468d0549008e7649a81135e04b0abcf71",
+  "resolveSig": "2BuXVLTLJpKTdbRmM4LfricbDwYFeZo6LrRMMiwQyJ3ie2Pp8d7Qs1SaPHK5khMxcehR2XLhUyoVN1AuaKH7ooJZ",
+  "memo": "sweat v1|event=401873097|market=DS8H4h3SAqGrk576PBujngTiCzbTKNiM6EyU2mu1FF86|side=yes|score=14-10|sha256=b02ae37b3d9c2482ad8eaf52d567928468d0549008e7649a81135e04b0abcf71",
+  "resolvedAt": "2026-12-06T19:41:42.645Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873097-half.json"
+}

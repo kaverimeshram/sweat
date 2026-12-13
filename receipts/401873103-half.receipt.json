@@ -1,0 +1,18 @@
+{
+  "eventId": "401873103",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "FSVZyn3vVhGeU79PEfUd8CHTvZzN4K3DVJfRKfCo2upB",
+  "marketId": 237454041225627,
+  "question": "DEN leads MIA at half?",
+  "side": "yes",
+  "score": "20-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873103",
+  "sha256": "1f9c85cfedec9322f338eb748c9bc2c6720adee1161a15b68a5553f269d501a3",
+  "resolveSig": "3eujBDHYm52M7B7mSyts7cbnbJDjiJwSrYsj3gzexXfqzF3HkjAmmVtqcAryAQbPHJn7keSf62sSchoWiH6SDb6A",
+  "memo": "sweat v1|event=401873103|market=FSVZyn3vVhGeU79PEfUd8CHTvZzN4K3DVJfRKfCo2upB|side=yes|score=20-3|sha256=1f9c85cfedec9322f338eb748c9bc2c6720adee1161a15b68a5553f269d501a3",
+  "resolvedAt": "2026-12-06T22:38:22.851Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873103-half.json"
+}

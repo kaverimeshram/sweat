@@ -1,0 +1,18 @@
+{
+  "eventId": "401873095",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "HCJpkqdzc1LSbPaHaLPQ4WfZp9fdSUzUQ3et3jHeHk1b",
+  "marketId": 137791271695236,
+  "question": "NYG leads SF at half?",
+  "side": "no",
+  "score": "16-20",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873095",
+  "sha256": "1b1d932ecaae5fb82d813faaaed153f1398e0ce4c4d32e9175cd09053b952d3a",
+  "resolveSig": "2obwBKSA8uyWTcR3DNgNGkq7F1h4zubvgHdi6keRyzEZkenuUxfqcfmvKADmZCdQgqtjE2AF2tAL6j5WRksStjCK",
+  "memo": "sweat v1|event=401873095|market=HCJpkqdzc1LSbPaHaLPQ4WfZp9fdSUzUQ3et3jHeHk1b|side=no|score=16-20|sha256=1b1d932ecaae5fb82d813faaaed153f1398e0ce4c4d32e9175cd09053b952d3a",
+  "resolvedAt": "2026-12-06T19:31:14.623Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873095-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401873105",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "4UWanC226K7zoe9USyMJeGytd2DPi9aWJwWxfxj6cS5z",
+  "marketId": 51243317586506,
+  "question": "NE beats BUF?",
+  "side": "yes",
+  "score": "26-24",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873105",
+  "sha256": "3e8e8736990835edc0d1c738c4a53208172ddfabc751cc4303dddea62200f009",
+  "resolveSig": "23dfMy2yKAUzmJWXFawudAXQ5DWdrqa18gYrm8pYTegrqedmHuzk7ovvXzwbo9gsez4szgLUoXT7o3FTgwZ83vuL",
+  "memo": "sweat v1|event=401873105|market=4UWanC226K7zoe9USyMJeGytd2DPi9aWJwWxfxj6cS5z|side=yes|score=26-24|sha256=3e8e8736990835edc0d1c738c4a53208172ddfabc751cc4303dddea62200f009",
+  "resolvedAt": "2026-12-07T00:38:19.378Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873105-winner.json"
+}

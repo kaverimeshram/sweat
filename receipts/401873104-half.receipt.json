@@ -1,0 +1,18 @@
+{
+  "eventId": "401873104",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "HgUTxMFzwv3F97MqLjNkaiKwRwJ7KTLjCApvcrb6G5F2",
+  "marketId": 8505338748019,
+  "question": "ARI leads PHI at half?",
+  "side": "no",
+  "score": "17-28",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
+  "sha256": "4abf111bc4ea88ac0c785b7790020d616e236e6148d1e1970c59c9326959adc4",
+  "resolveSig": "4tVc2mQtY9UWzRRm1CjJSStnUE2pWNhWFgjHkFrakqdkMJHXceaVNLf2hsCcW3ejB9run7xv7fSjbVPDeibQYCha",
+  "memo": "sweat v1|event=401873104|market=HgUTxMFzwv3F97MqLjNkaiKwRwJ7KTLjCApvcrb6G5F2|side=no|score=17-28|sha256=4abf111bc4ea88ac0c785b7790020d616e236e6148d1e1970c59c9326959adc4",
+  "resolvedAt": "2026-12-06T22:38:23.718Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873104-half.json"
+}

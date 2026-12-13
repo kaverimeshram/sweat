@@ -1,0 +1,18 @@
+{
+  "eventId": "401937104",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "BZrgceM5VRtcTN6iW8hCyxEdVcDgRQvdPFvQtAnu7Eor",
+  "marketId": 118403335796136,
+  "question": "TOR beats CHA?",
+  "side": "yes",
+  "score": "117-111",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
+  "sha256": "90a6a5e5c5e766a813e43cbfce73c3f95eb629a60b79f0d2ad53cf2262308895",
+  "resolveSig": "3Uvk4z1Nj7sRdcEysEdwrDPhgFFcCQyjBeak79SQP5LUDpBym4EriVFbP3kPmbzwye8QzuPx7fkhgVLiSgRLLj8b",
+  "memo": "sweat v1|event=401937104|market=BZrgceM5VRtcTN6iW8hCyxEdVcDgRQvdPFvQtAnu7Eor|side=yes|score=117-111|sha256=90a6a5e5c5e766a813e43cbfce73c3f95eb629a60b79f0d2ad53cf2262308895",
+  "resolvedAt": "2026-12-08T04:41:34.776Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937104-winner.json"
+}

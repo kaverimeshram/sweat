@@ -1,0 +1,6 @@
+sweat e2e 2026-12-04T22:23:01.704Z program GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y rpc https://api.devnet.solana.com
+operator E1DFNaf9FutV6goqF95MckgLxQqwUbPsj5PziVvzK8Gd trader 89RnBsp78usZiRjbuXMNCCg4YGk3munxuJMHbGYuJ8dz
+stale market LIB leads JXST at half? #401869535 E5th9P6MFmKN9zPykCN9jmRUz62AiyFEFaKfEiKst3k3 last accrual 32 min ago | accrual-aware quote 1347548 program simulation 1347549 textbook quote 2801298
+must-fail: textbook minOut 2773284 > program out 1347549 reverted with SlippageExceeded
+stale buy sig h2Z22dtNhC4dgCjC8Z1nQw3gwFi7B4n56wog8t8P8eojJDaWvu7iJwsDHH7BCg6UVLrJY5v3Tz8ubrF3pFoq72W minOut 1334072 received 1347547
+PASS e2e market FSqX7E26Fs7TtgJ5UQhPp3rhHiEaB8oMQ2NV1jSAaRcr operator SOL now 9.3788

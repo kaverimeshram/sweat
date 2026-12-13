@@ -1,0 +1,18 @@
+{
+  "eventId": "401873107",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "5pRoawAJQFr1vdru2tFwxezrZKC6JgHJHGwgCU7a5WFS",
+  "marketId": 86165570776977,
+  "question": "PIT leads HOU at half?",
+  "side": "yes",
+  "score": "7-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873107",
+  "sha256": "c1936f157e13ff4d0446ed1327ddced531c12bc80d40d493b7d857ec1d3cbeb8",
+  "resolveSig": "xBXMc5W5cmkxj5ixQpSWuHJn3tX6pftcfpY58ztRjnY4aVrFUN6CfRgBcbV5jSXSRaCtqySDAFPUqGoXjwjK7a6",
+  "memo": "sweat v1|event=401873107|market=5pRoawAJQFr1vdru2tFwxezrZKC6JgHJHGwgCU7a5WFS|side=yes|score=7-3|sha256=c1936f157e13ff4d0446ed1327ddced531c12bc80d40d493b7d857ec1d3cbeb8",
+  "resolvedAt": "2026-12-07T02:50:39.463Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873107-half.json"
+}

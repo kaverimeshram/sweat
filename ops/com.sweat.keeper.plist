@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.sweat.keeper</string>
+  <key>WorkingDirectory</key><string>/Users/kaveri/Desktop/revenue/pmhack/sweat</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/zsh</string><string>-lc</string><string>exec node keeper/index.cjs</string></array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>CREATE_AHEAD_H</key><string>80</string>
+    <key>CREATE_BUDGET_SOL</key><string>3</string>
+    <key>MIN_SOL</key><string>0.25</string>
+    <key>SEED_WIN</key><string>30</string>
+    <key>SEED_HALF</key><string>15</string>
+    <key>SEED_HEAD_WIN</key><string>150</string>
+    <key>SEED_HEAD_HALF</key><string>75</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/Users/kaveri/Desktop/revenue/pmhack/sweat/state/keeper.out.log</string>
+  <key>StandardErrorPath</key><string>/Users/kaveri/Desktop/revenue/pmhack/sweat/state/keeper.err.log</string>
+</dict>
+</plist>

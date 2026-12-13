@@ -1,0 +1,18 @@
+{
+  "eventId": "401873108",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "8FsCQE3ejatsPAZZk7WDcCnUYh5r3maoyDuYCgG57qLy",
+  "marketId": 65632946525139,
+  "question": "SEA leads DAL at half?",
+  "side": "yes",
+  "score": "30-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873108",
+  "sha256": "a9716cd849e1e2b2f6a03e9292f694525f350d3913caf7cbe7695baa6bae4d65",
+  "resolveSig": "2RqC9iuxoysJ4CnBXJ2BSCmWnLkVop1Xcvsdgx2zWWxV2mFsy7YhzRfKZ79Euh3orx3jSHveYSvqcv6nTLuGsQpZ",
+  "memo": "sweat v1|event=401873108|market=8FsCQE3ejatsPAZZk7WDcCnUYh5r3maoyDuYCgG57qLy|side=yes|score=30-10|sha256=a9716cd849e1e2b2f6a03e9292f694525f350d3913caf7cbe7695baa6bae4d65",
+  "resolvedAt": "2026-12-08T04:41:31.594Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873108-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401858318",
+  "league": "cfb",
+  "kind": "winner",
+  "marketPda": "8qhqgEcEgUjtS19yFCJuetke1AAy2JnnQ3C3ZWAdGs4Q",
+  "marketId": 118464892072382,
+  "question": "MIA beats WAKE?",
+  "side": "no",
+  "score": "31-34",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858318",
+  "sha256": "3ab310d3efd9ce3cf4d29cabc76935b74806afc13890e1e0f7b6987e2bf63be2",
+  "resolveSig": "2NtQVMP7PVpd8YRPwB41iWeW485u3vYnLvj8sBJCawrYo3GfT52URKWmmbMe88CNK9vdLWv9cZVmFpTRZxya9Di4",
+  "memo": "sweat v1|event=401858318|market=8qhqgEcEgUjtS19yFCJuetke1AAy2JnnQ3C3ZWAdGs4Q|side=no|score=31-34|sha256=3ab310d3efd9ce3cf4d29cabc76935b74806afc13890e1e0f7b6987e2bf63be2",
+  "resolvedAt": "2026-12-05T20:25:40.706Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401858318-winner.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401937102",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "5xykAEaz1hwtbh7nqejWtEKiVJ4Xb69yKGtrfCNaTLdK",
+  "marketId": 172375592349247,
+  "question": "DEN beats SAC?",
+  "side": "yes",
+  "score": "115-102",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+  "sha256": "b18e4ca2b2e42f5affe85ebde6c7129fbe5a4b844368be8dfa265aad5b4649f3",
+  "resolveSig": "2TKaEsG8DJC4B1qgWYUNbbgWfnQj9b6pSYxgGirxAPkvbizv4iWtFxPcekjKmdnahc6PR2CyzL9sGxcX5KzCFzJi",
+  "memo": "sweat v1|event=401937102|market=5xykAEaz1hwtbh7nqejWtEKiVJ4Xb69yKGtrfCNaTLdK|side=yes|score=115-102|sha256=b18e4ca2b2e42f5affe85ebde6c7129fbe5a4b844368be8dfa265aad5b4649f3",
+  "resolvedAt": "2026-12-07T04:31:50.587Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937102-winner.json"
+}

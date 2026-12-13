@@ -1,0 +1,18 @@
+{
+  "eventId": "401869546",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "7LEzqy6J3bXWRW4U6Ri4EkunQpfrYWrXD3XsYvuxZCng",
+  "marketId": 207036204846838,
+  "question": "GASO leads LT at half?",
+  "side": "yes",
+  "score": "24-17",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869546",
+  "sha256": "ee5e16cddbc3582357a914991361bbbc93dd7d6b82249191134cac351b3fade1",
+  "resolveSig": "2AcTm1YpxygW4qvESNSxpP1BYEb3r6R8iGekopgHXbq6uCKZcM9xa8evubSjiCpcrdoavcszRa66EqJ5WyQiPhoV",
+  "memo": "sweat v1|event=401869546|market=7LEzqy6J3bXWRW4U6Ri4EkunQpfrYWrXD3XsYvuxZCng|side=yes|score=24-17|sha256=ee5e16cddbc3582357a914991361bbbc93dd7d6b82249191134cac351b3fade1",
+  "resolvedAt": "2026-12-05T01:52:00.623Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869546-half.json"
+}

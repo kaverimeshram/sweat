@@ -1,0 +1,18 @@
+{
+  "eventId": "401909453",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "99YNjDys48acPB1SwwXPjoVDUiAqa46X86JtNP7nD4ig",
+  "marketId": 209836121234770,
+  "question": "POR leads MEM at half?",
+  "side": "no",
+  "score": "42-51",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
+  "sha256": "55d10f429a57116d2ae3e7856b688da6dde97dc5b688a941dd8f87895587eb4c",
+  "resolveSig": "PMhrtUEZ9rD9QB2K7Nv6431PeJcEd5ypKbnxW45JUDwb3xCBmgvE9zDEUorL6YWEA9mw9Y6FQ4MdUgKamycg58K",
+  "memo": "sweat v1|event=401909453|market=99YNjDys48acPB1SwwXPjoVDUiAqa46X86JtNP7nD4ig|side=no|score=42-51|sha256=55d10f429a57116d2ae3e7856b688da6dde97dc5b688a941dd8f87895587eb4c",
+  "resolvedAt": "2026-12-06T04:09:37.819Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909453-half.json"
+}

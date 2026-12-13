@@ -1,0 +1,18 @@
+{
+  "eventId": "401909450",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "HG2316kLVNvskBLMn4tbAPbbK4KA2PUJ9a6vMhMt3SLf",
+  "marketId": 84814084230482,
+  "question": "ATL beats PHI?",
+  "side": "yes",
+  "score": "107-98",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+  "sha256": "7bc37797366cbd838a385f6c0556b776d0ebcac87f89b17b909f90cdb7182afb",
+  "resolveSig": "3cEBgnMjarF5QuB9a7wzgPthNc26NWUamhz9q6SpSfBp6ABsyfnWrSxf9xcuJPeuv2DpoHHJymjTpdssG2X7ugCE",
+  "memo": "sweat v1|event=401909450|market=HG2316kLVNvskBLMn4tbAPbbK4KA2PUJ9a6vMhMt3SLf|side=yes|score=107-98|sha256=7bc37797366cbd838a385f6c0556b776d0ebcac87f89b17b909f90cdb7182afb",
+  "resolvedAt": "2026-12-05T04:14:10.482Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909450-winner.json"
+}

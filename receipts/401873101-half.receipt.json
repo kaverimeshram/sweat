@@ -1,0 +1,18 @@
+{
+  "eventId": "401873101",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "Wjs11U5FtyerXebRUKS97x7218882tnwhKs3QSeCmyY",
+  "marketId": 77984308039102,
+  "question": "TB leads LAC at half?",
+  "side": "yes",
+  "score": "13-3",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873101",
+  "sha256": "53226775d9c377a197a872a52456a96ebfe5ebfed3ce0c993e00f98b5640ddcb",
+  "resolveSig": "VsQWFK3dzvivERa7PW681fgJuv1xVRN4uV7VenfXP4nZqZE7R9q5ThQ72rDyZTy7FbwKHobdFo6t5GscfcdJFdU",
+  "memo": "sweat v1|event=401873101|market=Wjs11U5FtyerXebRUKS97x7218882tnwhKs3QSeCmyY|side=yes|score=13-3|sha256=53226775d9c377a197a872a52456a96ebfe5ebfed3ce0c993e00f98b5640ddcb",
+  "resolvedAt": "2026-12-06T19:30:39.060Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873101-half.json"
+}

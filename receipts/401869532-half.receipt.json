@@ -1,0 +1,18 @@
+{
+  "eventId": "401869532",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "A3q1hWZ35Y4u4JbGJvPeeJNuDtxPj3VLvd3FkxLDu7wu",
+  "marketId": 58778096162194,
+  "question": "UTSA leads UNT at half?",
+  "side": "yes",
+  "score": "14-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401869532",
+  "sha256": "45c969350da55b2411fbcf4e136490105e34309b1b1799a4b4d8dfed7397568b",
+  "resolveSig": "3cf3ZWYGxvgvHCufAKAkbggkppnXSh2VueYYKTVSwZAr7yWx9MrzMToiA2HeywoBcuoaWy4DVaHWi22hAgvHBRjz",
+  "memo": "sweat v1|event=401869532|market=A3q1hWZ35Y4u4JbGJvPeeJNuDtxPj3VLvd3FkxLDu7wu|side=yes|score=14-10|sha256=45c969350da55b2411fbcf4e136490105e34309b1b1799a4b4d8dfed7397568b",
+  "resolvedAt": "2026-12-06T02:43:21.678Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401869532-half.json"
+}

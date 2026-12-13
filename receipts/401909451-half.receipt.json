@@ -1,0 +1,18 @@
+{
+  "eventId": "401909451",
+  "league": "nba",
+  "kind": "half",
+  "marketPda": "Cp9nRkR4VkTGCvWaZM7BeNcbQEts7wwburc9DxLnEL9K",
+  "marketId": 3723377028901,
+  "question": "DAL leads SA at half?",
+  "side": "no",
+  "score": "48-63",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+  "sha256": "60a3b8dd2b3b4b3bbf16e98b0a01e00e662e65497c1805e0e3d4e740aab32067",
+  "resolveSig": "P4qAaHLfkeqcLX2zs8tM3eX5cwV6oJVTQnw41YMGig4c8wKHmLggSZNBCJGe6RgeKh3qwtHi8FmSoPyBPcNBfVS",
+  "memo": "sweat v1|event=401909451|market=Cp9nRkR4VkTGCvWaZM7BeNcbQEts7wwburc9DxLnEL9K|side=no|score=48-63|sha256=60a3b8dd2b3b4b3bbf16e98b0a01e00e662e65497c1805e0e3d4e740aab32067",
+  "resolvedAt": "2026-12-05T04:14:45.166Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909451-half.json"
+}

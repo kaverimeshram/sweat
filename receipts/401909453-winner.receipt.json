@@ -1,0 +1,18 @@
+{
+  "eventId": "401909453",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "HQtbMwuhWaDR72wPSoCDkUtssGMBpfGc8afTvfca5S4v",
+  "marketId": 248087488945364,
+  "question": "POR beats MEM?",
+  "side": "no",
+  "score": "88-102",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
+  "sha256": "d3fee38834301211d11135c16b27d5034a6bf4c6ee9cfeb9a6460d78a70f8ff9",
+  "resolveSig": "MvaULGGAXC6a1iMHKA6jjXLY9Cn4aXKEMmCCergaRRxHhpAXP2Vhr2DYXtxVpybAxkdc3V4QCSXxG2L6myVBGh7",
+  "memo": "sweat v1|event=401909453|market=HQtbMwuhWaDR72wPSoCDkUtssGMBpfGc8afTvfca5S4v|side=no|score=88-102|sha256=d3fee38834301211d11135c16b27d5034a6bf4c6ee9cfeb9a6460d78a70f8ff9",
+  "resolvedAt": "2026-12-06T05:31:48.127Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909453-winner.json"
+}

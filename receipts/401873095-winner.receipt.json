@@ -1,0 +1,18 @@
+{
+  "eventId": "401873095",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "4AeebSPbZUPQk4KPYgSxhxLnEkASXm81Ey136yUgZCav",
+  "marketId": 75424852657506,
+  "question": "NYG beats SF?",
+  "side": "no",
+  "score": "23-33",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873095",
+  "sha256": "555a9f64d48e2a2a40b278622ee3122fd9aa51db3fa3af734343e32c1634bd3a",
+  "resolveSig": "aSmoLYDGnLTdraxdDAXZmfHRQHitq1ToNN6v1Mtuxku4pfdLfz8n4no3q6zdM5ifkuN715w4aqdk858TnZvauv2",
+  "memo": "sweat v1|event=401873095|market=4AeebSPbZUPQk4KPYgSxhxLnEkASXm81Ey136yUgZCav|side=no|score=23-33|sha256=555a9f64d48e2a2a40b278622ee3122fd9aa51db3fa3af734343e32c1634bd3a",
+  "resolvedAt": "2026-12-06T22:16:49.745Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873095-winner.json"
+}

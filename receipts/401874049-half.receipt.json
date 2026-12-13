@@ -1,0 +1,18 @@
+{
+  "eventId": "401874049",
+  "league": "cfb",
+  "kind": "half",
+  "marketPda": "7KXj8tV5p2B7VysUdmGxpbz6c2HnZedvLvFqkPMdnydo",
+  "marketId": 114895047803081,
+  "question": "UNM leads NDSU at half?",
+  "side": "no",
+  "score": "13-13",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401874049",
+  "sha256": "d22159df6697e915a214a551c0e540f2e34bcda3f5ab6bfc48835756e45581b6",
+  "resolveSig": "3kpavTJe94i5xUAnggxeroXJt8TM3ZQXTCCoMD7b2xUHLJajnQaNG2fA22WNWrBKnQ5ubFFN2HoXVVoAB8u196Z",
+  "memo": "sweat v1|event=401874049|market=7KXj8tV5p2B7VysUdmGxpbz6c2HnZedvLvFqkPMdnydo|side=no|score=13-13|sha256=d22159df6697e915a214a551c0e540f2e34bcda3f5ab6bfc48835756e45581b6",
+  "resolvedAt": "2026-12-05T04:14:43.851Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401874049-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401873105",
+  "league": "nfl",
+  "kind": "half",
+  "marketPda": "9jUwr2sgZ5UtzJUyhnUx4828vWjcbp6BTbpVKA5jQNjJ",
+  "marketId": 74319106339218,
+  "question": "NE leads BUF at half?",
+  "side": "yes",
+  "score": "20-10",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873105",
+  "sha256": "41ee89ae4a831c14f151210e755c31db70ccfe45305d0c86b38761cef0d77ec2",
+  "resolveSig": "5E5pWjhfoJNhRhEMoHE4iCQvkiaCjQL4c4tf2BRQRKffbYVRG2bDCSg273TJvYnkcVd1ob9oFhDLa8XJxvpHABTp",
+  "memo": "sweat v1|event=401873105|market=9jUwr2sgZ5UtzJUyhnUx4828vWjcbp6BTbpVKA5jQNjJ|side=yes|score=20-10|sha256=41ee89ae4a831c14f151210e755c31db70ccfe45305d0c86b38761cef0d77ec2",
+  "resolvedAt": "2026-12-06T23:43:01.212Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873105-half.json"
+}

@@ -1,0 +1,18 @@
+{
+  "eventId": "401909451",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "EkRiUJTwensPuMChB1gMNu99bx6ULiKBpmUk421zEWF8",
+  "marketId": 201066179527039,
+  "question": "DAL beats SA?",
+  "side": "no",
+  "score": "122-129",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+  "sha256": "ba4b9a3be3ceb018708ab980db7385e172a01047791037bbe9118389d7e809ea",
+  "resolveSig": "2VZxEtSMMTWq77UAm7VMMN4MHQigpdboZKHfKkjpbf3BKcgwV1SM9Qkw6qEyFccSihVwqhcFBHUAbWqvcQHgjYeJ",
+  "memo": "sweat v1|event=401909451|market=EkRiUJTwensPuMChB1gMNu99bx6ULiKBpmUk421zEWF8|side=no|score=122-129|sha256=ba4b9a3be3ceb018708ab980db7385e172a01047791037bbe9118389d7e809ea",
+  "resolvedAt": "2026-12-05T05:22:06.120Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401909451-winner.json"
+}

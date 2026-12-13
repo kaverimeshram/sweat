@@ -1,0 +1,18 @@
+{
+  "eventId": "401873098",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "vyqDLsdM8yrR7ktVqmNgz7oqAHMRpzFAjDxW9mRAYTy",
+  "marketId": 247247708791090,
+  "question": "ATL beats DET?",
+  "side": "no",
+  "score": "12-20",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873098",
+  "sha256": "96ba34e0bcbede911985fb25065e33f34588f08ac426d298b4b2258e6b10cb5b",
+  "resolveSig": "ai6tRwhji8EbcvuH3Zioiio58R9T6h7MPuQYCm4Fe1R5UFxHoH1DCHmKnyUquVFCHG7skUDvJSyfp2qY7SAmpwR",
+  "memo": "sweat v1|event=401873098|market=vyqDLsdM8yrR7ktVqmNgz7oqAHMRpzFAjDxW9mRAYTy|side=no|score=12-20|sha256=96ba34e0bcbede911985fb25065e33f34588f08ac426d298b4b2258e6b10cb5b",
+  "resolvedAt": "2026-12-06T22:16:22.693Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873098-winner.json"
+}

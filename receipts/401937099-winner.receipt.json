@@ -1,0 +1,18 @@
+{
+  "eventId": "401937099",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "EiqXSPEoQwjiWYc2JH2p7aps4DZojoayC7j2gG3tNStz",
+  "marketId": 249580821947434,
+  "question": "NY beats WSH?",
+  "side": "no",
+  "score": "112-115",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
+  "sha256": "49128dda4913828c01b1738e43f245edd5653f86e04266502a744cfb22a98adf",
+  "resolveSig": "5owpKWAzyxuNafEGGEePHkwaHC8vLDwQ1D859kSgpyYAkLTWf4HqVZN6dNPoLcjRYm7sr2BRWfZjGsBD6Km9wEN1",
+  "memo": "sweat v1|event=401937099|market=EiqXSPEoQwjiWYc2JH2p7aps4DZojoayC7j2gG3tNStz|side=no|score=112-115|sha256=49128dda4913828c01b1738e43f245edd5653f86e04266502a744cfb22a98adf",
+  "resolvedAt": "2026-12-07T01:40:48.800Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937099-winner.json"
+}

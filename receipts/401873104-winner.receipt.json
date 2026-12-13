@@ -1,0 +1,18 @@
+{
+  "eventId": "401873104",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "5gbKzptUCv8Sfv8LxzXQCkTbZz823TcuXsdKQ8hc1N9b",
+  "marketId": 42205875953445,
+  "question": "ARI beats PHI?",
+  "side": "yes",
+  "score": "39-38",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
+  "sha256": "9275f645d8ec3dc19443f157f9a6f079b7ddb8fbbeac80b1cd2a71ba1f5e1c76",
+  "resolveSig": "5tzpmT8vx4kdgYTeYxFqYQgj6q6Rm935r8SBANWvoZkf6iTNkNRQyNA3qDiTGkCtbZ7ypAxhadT1wXbg1evtisPK",
+  "memo": "sweat v1|event=401873104|market=5gbKzptUCv8Sfv8LxzXQCkTbZz823TcuXsdKQ8hc1N9b|side=yes|score=39-38|sha256=9275f645d8ec3dc19443f157f9a6f079b7ddb8fbbeac80b1cd2a71ba1f5e1c76",
+  "resolvedAt": "2026-12-07T00:16:36.607Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873104-winner.json"
+}

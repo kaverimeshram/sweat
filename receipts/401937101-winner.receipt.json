@@ -1,0 +1,18 @@
+{
+  "eventId": "401937101",
+  "league": "nba",
+  "kind": "winner",
+  "marketPda": "335WTsZ6gVK13oXHmyGrSDkUJgReXRiSh6ymejhjhC8d",
+  "marketId": 57504614632465,
+  "question": "OKC beats LAL?",
+  "side": "no",
+  "score": "113-117",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
+  "sha256": "f30fa2d37e2cf70f741657abad450079ccb27814db303fe545ef98b71af86d28",
+  "resolveSig": "TYfpUJUn1mR4gczKyFN9qezkLUGPBko5UvrLgoK6ySpZ3Pmhc892P2DB6we3XuBXUtZqdQUUSg2akZ6iyfmE3az",
+  "memo": "sweat v1|event=401937101|market=335WTsZ6gVK13oXHmyGrSDkUJgReXRiSh6ymejhjhC8d|side=no|score=113-117|sha256=f30fa2d37e2cf70f741657abad450079ccb27814db303fe545ef98b71af86d28",
+  "resolvedAt": "2026-12-07T02:31:49.830Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401937101-winner.json"
+}

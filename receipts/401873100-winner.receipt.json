@@ -1,0 +1,18 @@
+{
+  "eventId": "401873100",
+  "league": "nfl",
+  "kind": "winner",
+  "marketPda": "8HPMVnyPQsWokPyE75cmRUzhKYEubWAci32c73mtZeXw",
+  "marketId": 156941488836514,
+  "question": "CHI beats JAX?",
+  "side": "yes",
+  "score": "27-9",
+  "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873100",
+  "sha256": "35ac90a8289399ffba07b82e05ca4277ca0622d059d90dfd3c5352681db7dade",
+  "resolveSig": "goTrS4MyKkrRGLrbrFP1VvHBJZBosLaJFXphgsnsXw6TrFtM7iJgs4Sana1pxuneGXm71gXD1RrVjxEhUpCqoQA",
+  "memo": "sweat v1|event=401873100|market=8HPMVnyPQsWokPyE75cmRUzhKYEubWAci32c73mtZeXw|side=yes|score=27-9|sha256=35ac90a8289399ffba07b82e05ca4277ca0622d059d90dfd3c5352681db7dade",
+  "resolvedAt": "2026-12-06T22:33:51.533Z",
+  "claimers": 0,
+  "e2e": false,
+  "file": "401873100-winner.json"
+}
